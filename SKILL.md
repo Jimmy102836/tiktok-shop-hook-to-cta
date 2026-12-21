@@ -8,7 +8,7 @@ description: >-
   Route health, beauty, food, and other claim-sensitive products through stricter evidence checks.
 license: MIT
 metadata:
-  version: "0.5.0"
+  version: "0.6.0"
   language: zh-CN
 ---
 
@@ -129,6 +129,9 @@ When a reference video is available, choose a content format as a separate decis
 alongside the angle when the product supports more than one production style. Read
 [references/nick-g-1572-video-analysis.md](references/nick-g-1572-video-analysis.md) when the user
 provides the Nick G video or asks to apply its framework.
+Read [references/nick-g-2176-hook-analysis.md](references/nick-g-2176-hook-analysis.md) when the user
+provides the 2,176-hook Nick G video or asks for stronger, more varied Hooks. Use its six Hook types,
+buyer-filter principle, sound-off check, and non-repetition rule.
 
 Choose from talking-head demo, skit, in-store finding, before-and-after, or comment reply. State why
 the selected format fits the buyer, proof, and filming conditions. Keep comparison and before-and-after
@@ -297,7 +300,9 @@ Use [references/claim-safety.md](references/claim-safety.md) for dental, health,
 food, finance, and safety-related products. Use [references/reference-video-analysis.md](references/reference-video-analysis.md)
 when a reference video or analysis document is present.
 Use [references/nick-g-1572-video-analysis.md](references/nick-g-1572-video-analysis.md) when the
-user refers to the 1,572-video study or wants the five-format and three-hook framework.
+user refers to the 1,572-video study or wants the five-format and three-hook framework. Use
+[references/nick-g-2176-hook-analysis.md](references/nick-g-2176-hook-analysis.md) when the user refers
+to the 2,176-hook study or asks for a stronger Hook system.
 
 ### 10. Score and revise before returning
 
@@ -328,6 +333,13 @@ Use its Hook, Story, Proof, CTA spine, three-layer Hook stack, five-format test,
 reverse-engineering checklist, and winner replication plan. Treat its revenue numbers, research count,
 scarcity examples, competitor comparisons, and strong proof language as claims from the speaker that
 require independent evidence before they enter a product script.
+
+If the requested video is Nick G's “I Studied 2,176 TikTok Shop Hooks So You Don't Have To,” also read
+[references/nick-g-2176-hook-analysis.md](references/nick-g-2176-hook-analysis.md). Use its six Hook
+types, buyer-filter principle, and two filming rules. Build Hook variants from call-out, reverse,
+villain-versus-hero, price anchor, process, and perspective mechanisms when the product supports
+them. Let the first frame and text carry different information from the spoken line. Keep all
+examples inside the product evidence and claim boundary.
 
 Do not copy the reference video's wording, identity, performance numbers, inventory language, or
 product claims. A reference video's sales or view count is case evidence about that video. It is not
