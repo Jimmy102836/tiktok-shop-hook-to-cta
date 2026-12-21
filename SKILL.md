@@ -8,7 +8,7 @@ description: >-
   Route health, beauty, food, and other claim-sensitive products through stricter evidence checks.
 license: MIT
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
   language: zh-CN
 ---
 
@@ -125,6 +125,15 @@ Choose one primary angle and one backup angle. Explain why the primary angle win
 include problem to demo, objection answer, comparison, POV or situation, value or price framing,
 routine or unboxing, and label or transparency.
 
+When a reference video is available, choose a content format as a separate decision. Test the format
+alongside the angle when the product supports more than one production style. Read
+[references/nick-g-1572-video-analysis.md](references/nick-g-1572-video-analysis.md) when the user
+provides the Nick G video or asks to apply its framework.
+
+Choose from talking-head demo, skit, in-store finding, before-and-after, or comment reply. State why
+the selected format fits the buyer, proof, and filming conditions. Keep comparison and before-and-after
+claims inside the evidence boundary.
+
 When the user says a script feels flat, repetitive, or too similar to another script, read
 [references/creative-diversity.md](references/creative-diversity.md). Generate five hooks from at
 least five different mechanisms. Vary the first-frame action, emotional entry, sentence structure,
@@ -167,6 +176,16 @@ Use this sequence for a 30-second draft.
 Every major feature needs an action, a visible detail, and a spoken line. Keep the spoken draft
 around 70–90 English words for 30 seconds when the format is English. Write complete lines that a
 creator can say naturally.
+
+When a reference-video framework is requested, combine three opening signals in the first 0–3 seconds
+when the product can support them.
+
+- Visual hook. A visible action, contrast, reaction, or unresolved state
+- Verbal hook. A short spoken line that opens a question or tension
+- Text hook. A brief on-screen line in a safe area that reinforces the open loop
+
+Put the three signals in the Hook slate and the first shot rows. Do not force a visual stunt that the
+product cannot support. Keep one clear question and one proof path.
 
 Do not stack features as a list. For each major feature, write one benefit line that answers what it
 helps the buyer do, feel, decide, or avoid in the intended buying moment. Use feature-to-benefit
@@ -268,6 +287,8 @@ whether a line is narration, on-screen text, an edit instruction, or a complianc
 16. Creative diversity check
 17. Test plan and success metrics
 18. Optional reference-video pattern notes
+19. Hook stack and selected content format when a reference video is used
+20. Winner replication plan when performance data identifies a winning version
 
 Use [references/full-script-template.md](references/full-script-template.md) for the production table.
 Use [references/value-and-friction.md](references/value-and-friction.md) for feature interpretation,
@@ -275,6 +296,8 @@ value stacking, shipping treatment, and urgency selection.
 Use [references/claim-safety.md](references/claim-safety.md) for dental, health, wellness, beauty,
 food, finance, and safety-related products. Use [references/reference-video-analysis.md](references/reference-video-analysis.md)
 when a reference video or analysis document is present.
+Use [references/nick-g-1572-video-analysis.md](references/nick-g-1572-video-analysis.md) when the
+user refers to the 1,572-video study or wants the five-format and three-hook framework.
 
 ### 10. Score and revise before returning
 
@@ -298,6 +321,13 @@ When a reference video is available, analyze the complete accessible sequence. R
 opening promise, objection or situation, demonstration method, benefit translation, offer frame,
 shot rhythm, closing action, and iteration lesson. Transfer the mechanism and pacing. Rebuild the
 words, proof, and offer around the current product.
+
+If the requested video is Nick G's “I Studied 1,572 Viral TikTok Shop Affiliate Videos So You Don't
+Have To,” also read [references/nick-g-1572-video-analysis.md](references/nick-g-1572-video-analysis.md).
+Use its Hook, Story, Proof, CTA spine, three-layer Hook stack, five-format test, conversion metrics,
+reverse-engineering checklist, and winner replication plan. Treat its revenue numbers, research count,
+scarcity examples, competitor comparisons, and strong proof language as claims from the speaker that
+require independent evidence before they enter a product script.
 
 Do not copy the reference video's wording, identity, performance numbers, inventory language, or
 product claims. A reference video's sales or view count is case evidence about that video. It is not
@@ -346,6 +376,8 @@ Before returning the package, verify the following.
   and claim boundary
 - Three to five angles were scored and one primary angle was selected
 - The first three seconds contain a specific buyer question or visible action
+- When reference-video mode is used, the first three seconds align a visual, verbal, and text Hook or
+  document why one layer is unavailable
 - The body answers a real objection or situation before stacking features
 - Every major feature follows feature to mechanism to buyer outcome to footage proof
 - At least three buyer benefits are stated in plain language
@@ -360,3 +392,4 @@ Before returning the package, verify the following.
 - Any urgency is visible or seller-confirmed
 - The CTA uses one real urgency source or clearly labels the offer as current and variable
 - The output includes a next test and the metric that will judge it
+- When a format test is requested, the output names the selected format and the next format to test

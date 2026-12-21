@@ -117,6 +117,26 @@ Use five distinct mechanisms across the full hook slate. Vary the creator role, 
 buyer question, sentence structure, and proof shown first. A slate with three similar “check the
 label” or “before you buy” openings needs a rewrite.
 
+## [DECISION] Hook stack
+
+> **Purpose / 用途**: Align the first visual, spoken line, and on-screen text so the opening has one clear curiosity loop.
+> **Use / 使用方法**: Fill this in when a reference video or performance review calls for a stronger first three seconds. Keep the layers coordinated and keep unsupported claims out.
+
+| Layer | Exact line or action | Time | Proof or open loop | Why it fits this buyer |
+| --- | --- | --- | --- | --- |
+| Visual hook |  | 0–1s |  |  |
+| Verbal hook |  | 0–3s |  |  |
+| Text hook |  | 0–3s |  |  |
+
+## [DECISION] Content format
+
+> **Purpose / 用途**: Choose the production style that best matches the product, buyer, and available proof.
+> **Use / 使用方法**: Select one format for the control and name the next format to test. Do not let every product default to the same format.
+
+| Format | Selected / test next | Fit reason | Required footage | Risk or limitation |
+| --- | --- | --- | --- | --- |
+| Talking head demo / Skit / In-store finds / Before & after / Comment reply |  |  |  |  |
+
 ## [SCRIPT] Control spoken draft
 
 > **Purpose / 用途**: Give the creator the complete narration in speaking order from Hook through CTA.
@@ -144,6 +164,15 @@ offer, friction removal, and CTA. Add word count and estimated duration.
 | 21–24s |  |  |  |  |  | social proof or label |
 | 24–27s |  |  |  |  |  | price, pack, or friction removal |
 | 27–30s |  |  |  |  |  | CTA and loopable end frame |
+
+## [SHOT] Proof sequence
+
+> **Purpose / 用途**: Make the proof path visible so the viewer can see the product, evidence, and offer in the order the script promises them.
+> **Use / 使用方法**: Mark the first complete product view, each proof action, any comparison condition, and the final offer frame.
+
+| Time | Proof type | What is visible | Spoken claim | Evidence source | Claim boundary |
+| --- | --- | --- | --- | --- | --- |
+|  | Use / label / review / comparison / before-after / offer |  |  |  |  |
 
 ## [DECISION] Benefit translation check
 
@@ -231,3 +260,24 @@ and proof ladder.
 Record 1-second hold, 3-second hold, 6-second retention, average watch time, completion rate, product
 CTR, add-to-cart rate, conversion rate, and repeated comments. Change one variable after diagnosing
 the earliest drop.
+
+## [TEST] Format test
+
+> **Purpose / 用途**: Compare production formats with a conversion metric instead of choosing by taste.
+> **Use / 使用方法**: Keep the product angle and offer stable while testing the selected format against the next format.
+
+| Version | Format | Kept constant | Changed variable | Primary metric | Decision rule |
+| --- | --- | --- | --- | --- | --- |
+| Control |  |  |  |  |  |
+| Challenger |  |  |  |  |  |
+
+## [TEST] Winner replication plan
+
+> **Purpose / 用途**: Turn a winning video into several diagnosable variations without reposting the exact same file.
+> **Use / 使用方法**: Keep the winning angle and proof path. Change one item per version and stop when conversion falls below the agreed threshold.
+
+| Variation | Kept from winner | One change | Metric to watch | Stop or continue rule |
+| --- | --- | --- | --- | --- |
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |

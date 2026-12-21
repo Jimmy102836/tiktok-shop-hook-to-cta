@@ -56,6 +56,7 @@ npx skills@latest add Jimmy102836/tiktok-shop-hook-to-cta
 - `references/value-and-friction.md` 负责 benefit、value、运费和购买阻力
 - `references/creative-diversity.md` 负责不同创意机制和 hook 变化
 - `references/claim-safety.md` 负责健康、美容、食品和敏感声称
+- `references/nick-g-1572-video-analysis.md` 记录三层 Hook、五种内容形式和赢家放大方法
 - `examples/ceelike-toothpaste.md` 展示一份带标签的完整样例
 
 ## 设计边界
@@ -68,4 +69,4 @@ npx skills@latest add Jimmy102836/tiktok-shop-hook-to-cta
 
 ## 版本
 
-当前版本是 `0.4.0`。这次更新增加了统一输出标签、区块用途说明和使用方法，让创作者、剪辑师和审核人员可以快速分清每段内容的工作。
+当前版本是 `0.5.0`。这次更新增加了参考视频框架、三层 Hook、内容形式测试、证明顺序和赢家变体计划，让创作者、剪辑师和审核人员可以快速分清每段内容的工作。
