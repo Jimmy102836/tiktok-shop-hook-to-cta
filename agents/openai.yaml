@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok Shop Conversion Script"
+  short_description: "Turn a TikTok Shop link into a conversion brief, control script, challengers, and test plan"
+  default_prompt: "Use $tiktok-shop-hook-to-cta to inspect this product link, mine buyer objections, score angles, and write the highest-potential TikTok Shop control script with two test challengers."

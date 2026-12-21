@@ -1,0 +1,233 @@
+# Full conversion script template
+
+> **Purpose / 用途**: Provide a repeatable Markdown layout for a complete TikTok Shop selling
+> package from product evidence through CTA and testing.
+> **Use / 使用方法**: Keep the labels, replace the blanks, and make every section understandable
+> to a creator, editor, or reviewer who did not see the research process.
+
+## How to read this file
+
+> **Purpose / 用途**: Tell the reader what each kind of block is for before they reach the script.
+> **Use / 使用方法**: Keep this legend at the top of every generated script Markdown file.
+
+| Tag | Meaning | What to do with it |
+| --- | --- | --- |
+| `[INPUT]` | Page facts, review language, or supplied evidence | Verify it against the live listing |
+| `[DECISION]` | Buyer, angle, value, or friction choice | Use it to understand the strategy |
+| `[SCRIPT]` | Words the creator says | Record naturally. Do not read table labels aloud |
+| `[SHOT]` | Filming, prop, overlay, sound, and edit directions | Use it as the production plan |
+| `[OFFER]` | Price, shipping, coupon, urgency, or CTA information | Recheck immediately before publishing |
+| `[INTERNAL]` | Claim safety, risk, or review notes | Keep for the team. Do not read aloud unless explicitly included in the spoken draft |
+| `[TEST]` | Version changes and success metrics | Use it to run and compare the next test |
+
+Every major heading below must use a tag and include the following two lines.
+
+```markdown
+> **Purpose / 用途**: What this section is meant to accomplish.
+> **Use / 使用方法**: What the creator, editor, or producer should do with it.
+```
+
+Use this template when a user provides a product link and wants a creator-ready selling draft. Keep
+facts, review language, inferences, and unknowns separate. The template is designed for a 30-second
+control script with two lightweight challengers.
+
+## [INPUT] Commerce brief
+
+> **Purpose / 用途**: Establish the product facts and the evidence boundary before writing persuasive copy.
+> **Use / 使用方法**: Verify each row against the page. Only rows marked safe to say aloud may enter narration.
+
+| Field | Value | Source | Confidence | Safe to say aloud |
+| --- | --- | --- | --- | --- |
+| Product and seller |  |  |  | yes / review |
+| Default variant |  |  |  | yes / review |
+| Price, pack, and shipping |  |  |  | yes / review |
+| Coupon or offer |  |  |  | yes / variable |
+| Product facts |  |  |  | yes / review |
+| Visible proof |  |  |  | yes / review |
+| Demonstrable action |  |  |  | yes / inference |
+| Friction or limitation |  |  |  | yes / flag |
+| Claim gap |  |  |  | no |
+
+## [INPUT] Review and objection map
+
+> **Purpose / 用途**: Find the buyer's language, purchase trigger, and hesitation that the script should answer.
+> **Use / 使用方法**: Pull short phrases from reviews or questions. Mark missing review text as unknown instead of inventing it.
+
+| Buyer phrase or finding | Type | Frequency | Script use |
+| --- | --- | --- | --- |
+|  | purchase trigger / use occasion / praise / complaint / doubt |  | hook / setup / proof / friction |
+
+## [DECISION] Conversion brief
+
+> **Purpose / 用途**: Convert product facts into a specific buyer, buying moment, desired outcome, objection, proof, and offer trigger.
+> **Use / 使用方法**: Complete this before choosing a hook so the video has a buyer decision to resolve.
+
+- Target buyer
+- Purchase moment
+- Problem or desire
+- Desired practical outcome
+- Main objection
+- Product mechanism
+- Visible proof
+- Current offer trigger
+- Friction to remove
+- Claim boundary
+
+## [DECISION] Value stack
+
+> **Purpose / 用途**: Explain why the product is worth considering now by connecting the desired result, what the buyer receives, proof, and risk reduction.
+> **Use / 使用方法**: Use the stack to choose benefits and offer language. Do not turn it into a feature list.
+
+| Desired outcome | What the buyer receives | Why it matters now | Proof | Risk reduced |
+| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
+
+Include at least three buyer benefits in the spoken draft. Translate each major feature into a
+benefit line that explains what the buyer can do, feel, decide, or avoid.
+
+## [DECISION] Angle score
+
+> **Purpose / 用途**: Select the selling angle with the best mix of buyer relevance, visible proof, evidence, offer clarity, and audience fit.
+> **Use / 使用方法**: Score several angles, select one primary angle, and keep one backup for testing.
+
+| Angle | Pain relevance /30 | Visual proof /25 | Evidence /20 | Offer /15 | Audience /10 | Risk and friction | Total | Decision |
+| --- | ---: | ---: | ---: | ---: | ---: | --- | ---: | --- |
+|  |  |  |  |  |  |  |  | primary / backup / reject |
+
+## [DECISION] Selling hypothesis
+
+> **Purpose / 用途**: State the reason this specific buyer should keep watching and click.
+> **Use / 使用方法**: Use one sentence to connect the buyer, problem or desire, visible proof, and friction removed.
+
+“[Target buyer] will keep watching and click because [problem or desire] is shown through [visible
+proof], and the offer removes [friction].”
+
+## [SCRIPT] Hook slate
+
+> **Purpose / 用途**: Offer distinct first-frame openings that can stop the scroll and test different creative mechanisms.
+> **Use / 使用方法**: Choose one hook for the control and reserve the others for controlled tests. Film the opening visual exactly as described.
+
+| Version | Spoken hook | On-screen text | Opening visual | Mechanism | Test role |
+| --- | --- | --- | --- | --- | --- |
+| Control |  |  |  |  | primary |
+| Challenger A |  |  |  |  | hook variable |
+| Challenger B |  |  |  |  | first-body variable |
+
+Use five distinct mechanisms across the full hook slate. Vary the creator role, first-frame action,
+buyer question, sentence structure, and proof shown first. A slate with three similar “check the
+label” or “before you buy” openings needs a rewrite.
+
+## [SCRIPT] Control spoken draft
+
+> **Purpose / 用途**: Give the creator the complete narration in speaking order from Hook through CTA.
+> **Use / 使用方法**: Read it aloud at a natural pace, adjust wording for the creator's voice, and keep the facts inside the evidence boundary.
+
+Write the complete narration in the order the creator will say it. Include the hook, buyer
+qualification, objection or situation, demonstration transitions, feature-to-benefit lines, proof,
+offer, friction removal, and CTA. Add word count and estimated duration.
+
+## [SHOT] Control shot table
+
+> **Purpose / 用途**: Translate the narration into a shootable and editable video plan.
+> **Use / 使用方法**: Film the action in the Shot column, record the Spoken line, add the On-screen text, then follow the Sound and Edit note.
+
+| Time | Shot and action | Spoken line | On-screen text | Sound | Edit note | Beat purpose |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0–1s |  |  |  |  |  | visual interruption |
+| 1–3s |  |  |  |  |  | promise and open loop |
+| 3–6s |  |  |  |  |  | buyer qualification and resistance |
+| 6–9s |  |  |  |  |  | demonstration method |
+| 9–12s |  |  |  |  |  | first visual reset |
+| 12–15s |  |  |  |  |  | visible product action |
+| 15–18s |  |  |  |  |  | feature to buyer outcome |
+| 18–21s |  |  |  |  |  | second benefit and proof |
+| 21–24s |  |  |  |  |  | social proof or label |
+| 24–27s |  |  |  |  |  | price, pack, or friction removal |
+| 27–30s |  |  |  |  |  | CTA and loopable end frame |
+
+## [DECISION] Benefit translation check
+
+> **Purpose / 用途**: Confirm that every important feature has a buyer meaning, outcome, and visible proof.
+> **Use / 使用方法**: Rewrite any row that only repeats a specification without explaining why the buyer should care.
+
+| Feature | What happens or why it matters | Buyer outcome | Footage proof |
+| --- | --- | --- | --- |
+|  |  |  |  |
+
+## [OFFER] Offer-value check
+
+> **Purpose / 用途**: Prevent price, shipping, pack, coupon, and checkout language from creating a surprise after the click.
+> **Use / 使用方法**: Recheck the live listing and update overlays and spoken wording before publishing.
+
+- Exact item, variant, pack, or quantity
+- Current price wording
+- Free shipping or paid-shipping treatment
+- Coupon or offer eligibility
+- One friction handled before the CTA
+- Final-total wording when shipping or coupon eligibility can change
+
+## [DECISION] Feature interpretation check
+
+> **Purpose / 用途**: Match each product attribute to an understandable benefit, audience, evidence source, and claim boundary.
+> **Use / 使用方法**: Use this table to decide which features deserve screen time and which should stay out of the script.
+
+| Feature | Plain-language meaning | Buyer benefit | Likely audience | Page evidence | Claim boundary |
+| --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |
+
+## [OFFER] Urgency check
+
+> **Purpose / 用途**: Make sure the CTA uses a real current reason to act instead of invented scarcity.
+> **Use / 使用方法**: Show the page signal on screen when possible and remove countdown wording when no time-bound signal exists.
+
+- Urgency source. Price / coupon / availability / purchase moment / decision
+- Exact page signal
+- Spoken wording
+- On-screen proof
+- CTA action
+- Time phrase allowed. yes / no
+
+## [TEST] Challenger notes
+
+> **Purpose / 用途**: Define exactly what changes in each challenger so test results remain interpretable.
+> **Use / 使用方法**: Keep product facts, offer, and CTA stable unless the changed variable is explicitly named.
+
+- Challenger A changes only the opening hook and first visual. Keep the body, offer, and CTA.
+- Challenger B changes only the first body angle. Keep the product facts, offer, and CTA.
+- State the hypothesis and success metric for each version.
+
+Choose a different body architecture for each challenger when the product supports it. Useful forms
+include an audit, mini-story, debate, live test, routine, unboxing to offer, flavor or option draft,
+and proof ladder.
+
+## [INTERNAL] Offer and claim review
+
+> **Purpose / 用途**: Catch inaccurate offer wording, unsupported outcomes, and publishing risks before recording or posting.
+> **Use / 使用方法**: Keep this block for the producer or reviewer. Do not read it as part of the ad.
+
+- Exact variant and pack
+- Current price and shipping
+- Coupon terms and eligibility
+- Buyer fit, usage, setup, or compatibility
+- Return, food-safety, age, or other limitation
+- Unsupported claims removed or clearly flagged
+
+## [TEST] Test plan
+
+> **Purpose / 用途**: Turn the control and challengers into a measurable experiment.
+> **Use / 使用方法**: Record the named metric for each version and keep the version that wins on the agreed decision rule.
+
+| Version | Changed variable | Hypothesis | Primary metric | Keep if |
+| --- | --- | --- | --- | --- |
+| Control |  |  |  |  |
+| Challenger A | Hook |  | 1–3s hold |  |
+| Challenger B | First body angle |  | 6s retention or product CTR |  |
+
+## [TEST] Post-publish diagnosis
+
+> **Purpose / 用途**: Identify the earliest performance drop and choose one variable for the next revision.
+> **Use / 使用方法**: Fill this in after publishing with platform metrics and repeated comment objections.
+
+Record 1-second hold, 3-second hold, 6-second retention, average watch time, completion rate, product
+CTR, add-to-cart rate, conversion rate, and repeated comments. Change one variable after diagnosing
+the earliest drop.
