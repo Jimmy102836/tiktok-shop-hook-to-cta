@@ -56,6 +56,10 @@ npx skills@latest add Jimmy102836/tiktok-shop-hook-to-cta
 
 ## 关键参考文件
 
+- [员工使用说明书 Markdown](docs/tiktok-shop-hook-to-cta-员工使用说明书.md)，适合拍摄、剪辑、审核和发布人员
+- [员工使用说明书 Word](docs/tiktok-shop-hook-to-cta-员工使用说明书.docx)
+- [员工使用说明书 PDF](docs/tiktok-shop-hook-to-cta-员工使用说明书.pdf)
+
 - `SKILL.md` 是 Codex 入口指令
 - `references/full-script-template.md` 是完整输出模板
 - `references/conversion-engine.md` 负责证据、角度评分和转化流程

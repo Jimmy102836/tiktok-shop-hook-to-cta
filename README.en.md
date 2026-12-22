@@ -62,6 +62,10 @@ repeating the same sentence.
 
 ## Key references
 
+- [Chinese employee handbook in Markdown](docs/tiktok-shop-hook-to-cta-员工使用说明书.md) for filming, editing, review and publishing
+- [Chinese employee handbook in Word](docs/tiktok-shop-hook-to-cta-员工使用说明书.docx)
+- [Chinese employee handbook in PDF](docs/tiktok-shop-hook-to-cta-员工使用说明书.pdf)
+
 - `SKILL.md` is the entry instruction
 - `references/full-script-template.md` is the creator-ready output template
 - `references/conversion-engine.md` handles evidence, angle scoring and conversion flow
