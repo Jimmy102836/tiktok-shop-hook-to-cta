@@ -56,7 +56,7 @@ npx skills@latest add Jimmy102836/tiktok-shop-hook-to-cta
 
 ## 版本记录
 
-当前版本 `0.9.1`。body 围绕一个实验、争论或悬念推进，CTA 接着剧情说，拍摄人员只看第一部分的拍摄稿。新版样例见 [examples/ceelike-toothpaste.md](examples/ceelike-toothpaste.md)。
+当前版本 `0.10.0`。body 围绕一个实验、争论或悬念推进，CTA 接着剧情说，拍摄人员只看第一部分的拍摄稿。顾虑多的商品可以写 60 到 90 秒的问答长版。新版样例见 [examples/ceelike-toothpaste.md](examples/ceelike-toothpaste.md)。
 
 每个版本改了什么，见 [CHANGELOG.md](CHANGELOG.md) 和 [Releases](https://github.com/Jimmy102836/tiktok-shop-hook-to-cta/releases)。
 
@@ -76,6 +76,7 @@ npx skills@latest add Jimmy102836/tiktok-shop-hook-to-cta
 - `references/nick-g-2176-hook-analysis.md` 记录六种 Hook、买家筛选逻辑和拍摄规则
 - `references/benjamin-jordan-hook-analysis.md` 记录三层 Hook、视觉打断、情绪声音、字幕角色和买家筛选检查
 - `references/cj-weber-1000-video-analysis.md` 记录对比演示、爆后跟进、好坏爆款判断和类目打法
+- `references/objection-chain-skit-analysis.md` 记录双人问答、顾虑链、下单演示和逐句拆稿
 
 ## 设计边界
 

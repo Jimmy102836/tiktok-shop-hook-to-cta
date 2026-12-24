@@ -41,8 +41,8 @@ close should explain why the viewer should act now and what to tap.
   contrast, an unresolved state, or a satisfying action when the product supports it.
 - Treat the verbal or auditory opening as an emotion-transfer device as well as a line of copy. Record
   the tone, reaction, sound, or music beat that makes the stance audible and leave one answer open.
-- Give the text Hook one job. It can add context, a buyer benefit, or real social proof. It should add
-  information rather than repeat the spoken line.
+- Give the text Hook one job. It can add context, a buyer benefit, real social proof, or a strong verified
+  offer. It should add information rather than repeat the spoken line.
 - Use two attention mechanisms in the first few seconds when the product can support them.
 - State the objection or price assumption clearly, then answer it with a demonstration or supported
   explanation.
@@ -68,7 +68,7 @@ Record the following when another video is accessible.
 | Opening action | The first visible movement, prop, expression, or scene |
 | Spoken hook | The first sentence and the tension it creates |
 | Auditory cue | Tone, reaction, sound, or music beat that transfers emotion |
-| Text role | Context, buyer benefit, or social proof |
+| Text role | Context, buyer benefit, social proof, or offer |
 | Buyer-fit signal | The exact buyer the Hook is designed to attract |
 | Objection or situation | The buyer frustration, doubt, or price assumption |
 | Demonstration method | What the creator does and how the viewer can verify it |
@@ -78,6 +78,21 @@ Record the following when another video is accessible.
 | Shot rhythm | Approximate shot changes and visual resets |
 | Closing action | The exact action requested from the viewer |
 | Iteration lesson | What should be tested or revised in the next version |
+
+## Line-by-line study
+
+Use this when the user supplies the transcript of a selling video. Go through every line in order and
+write down why it is there, not only what it says. Paraphrase instead of storing the full transcript.
+
+| Line, paraphrased | Action on screen | Job | Doubt it answers | What transfers | Evidence our product needs |
+| --- | --- | --- | --- | --- | --- |
+|  | seen / described / unknown | raise a question / answer a doubt / show proof / move toward purchase |  |  |  |
+
+Then answer three questions.
+
+- Which doubts appear, and in what order
+- Which lines could be removed without losing anything
+- Which jobs does our draft leave undone
 
 ## Transfer rule
 

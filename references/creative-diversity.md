@@ -28,6 +28,8 @@ repeating the same sentence pattern.
     Do not present a fabricated comment as a real viewer statement.
 13. **Same-scene contrast**. Open on the problem going wrong, then repeat the exact scene with the
     product in place.
+14. **Noticed result**. Another person reacts to the result and asks how it happened before the product
+    appears. The result has to be real, without filters or help from other products.
 
 ## Diversity gate
 
@@ -53,7 +55,7 @@ When a reference-video framework calls for a stronger opening, record the three 
   action, or unresolved state that breaks the expected feed pattern.
 - **Verbal or auditory emotion**. Name the stance the creator transfers through delivery, a reaction,
   sound, or music beat, and state the question that remains unanswered.
-- **Text role**. Mark the line as context, buyer benefit, or social proof. Keep it short, readable in
+- **Text role**. Mark the line as context, buyer benefit, social proof, or a strong verified offer. Keep it short, readable in
   the safe area, and different from the spoken sentence.
 
 Every hook also needs a buyer-fit hypothesis. State who should recognize the opening, why that person
@@ -75,6 +77,9 @@ or CTA style in consecutive scripts for one account.
 - **Unboxing to offer**. Packaging and product detail lead into pack, price, and CTA.
 - **Flavor or option draft**. The creator compares choices using a stated criterion.
 - **Proof ladder**. Start with the strongest visible proof, then add the context and offer.
+- **Objection chain**. A friend who wants the result asks one practical question after another, and each
+  answer is shown. It suits long versions. See
+  [objection-chain-skit-analysis.md](objection-chain-skit-analysis.md).
 
 ## Product-specific creative routing
 

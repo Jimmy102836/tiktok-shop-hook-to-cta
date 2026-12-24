@@ -46,6 +46,7 @@ control script with two lightweight challengers.
 | Product and seller |  |  |  | yes / review |
 | Default variant |  |  |  | yes / review |
 | Price, pack, and shipping |  |  |  | yes / review |
+| Similar products elsewhere and units available |  |  |  | no, tell the user |
 | Coupon or offer |  |  |  | yes / variable |
 | Product facts |  |  |  | yes / review |
 | Visible proof |  |  |  | yes / review |
@@ -197,7 +198,21 @@ Keep this check in the working notes. Do not put it in Part 1.
 
 | Style | Line | Action on screen | Used in the control |
 | --- | --- | --- | --- |
-| callback / shrug / right moment / story ending |  |  | yes / no |
+| callback / shrug / right moment / story ending / asked for |  |  | yes / no |
+
+## [SCRIPT] Long version
+
+> **Purpose / 用途**: Answer three or more real doubts in one video when a short script cannot carry the sale.
+> **Use / 使用方法**: Skip this block for simple, low-priced products. Keep it between 60 and 90 seconds and change the action, angle, or place every 5–8 seconds.
+
+| Time | Question the friend asks | Source of the doubt | Answer, spoken | Action that proves it | On-screen text |
+| --- | --- | --- | --- | --- | --- |
+|  | noticed result |  |  |  | context or verified offer |
+|  | is it right for me, and which one |  |  |  |  |
+|  | how do I use it |  |  |  |  |
+|  | is it a hassle |  |  |  |  |
+|  | is it worth the price |  |  |  |  |
+|  | how do I buy it |  | the CTA | phone recording when there is a choice to make | price and shipping |
 
 ## [SHOT] Proof sequence
 

@@ -66,8 +66,9 @@ Product CTR, add-to-cart and conversion judge whether the Hook found qualified b
 
 ## Version history
 
-The current version is `0.9.1`. Bodies run on one experiment, argument, or open question, CTAs continue the scene, and
-filming staff only read the shooting sheet. See the new example in
+The current version is `0.10.0`. Bodies run on one experiment, argument, or open question, CTAs continue the scene, and
+filming staff only read the shooting sheet. Products that raise several doubts can use a 60 to 90 second
+question-and-answer version. See the new example in
 [examples/ceelike-toothpaste.md](examples/ceelike-toothpaste.md).
 
 Changes in every version are listed in [CHANGELOG.md](CHANGELOG.md) and on the
@@ -89,6 +90,7 @@ Changes in every version are listed in [CHANGELOG.md](CHANGELOG.md) and on the
 - `references/nick-g-2176-hook-analysis.md` covers six Hook types, buyer filtering and filming rules
 - `references/benjamin-jordan-hook-analysis.md` covers visual interruption, emotional audio, text roles and buyer-fit checks
 - `references/cj-weber-1000-video-analysis.md` covers contrast demonstration, follow-ups, good versus bad viral and category patterns
+- `references/objection-chain-skit-analysis.md` covers question-and-answer skits, doubt order, filmed purchase steps and line-by-line study
 
 ## Boundaries
 

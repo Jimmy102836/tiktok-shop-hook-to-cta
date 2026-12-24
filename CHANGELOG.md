@@ -4,6 +4,34 @@
 
 Every release needs its own section here. The GitHub Release notes are taken from the matching section.
 
+## [0.10.0] - 2026-12-24
+
+**新增**
+
+- 60 到 90 秒的长版，由一个想要商品的朋友把买家的顾虑逐个问出来
+- 新的开头方式，别人先注意到结果，商品晚几秒出现
+- 新的结尾方式，由对方主动问怎么买
+- 需要选尺寸、套装或优惠券时，用手机录屏演示下单
+- 逐句拆稿表，用来分析用户提供的带货视频转写
+- 写脚本前先比较同类商品价格和库存，差距大就先提醒
+- 双人问答视频的拆解参考文件
+
+**调整**
+
+- 口播和字幕只讲好处，缺点写在负责人备注里，也不说和缺点相反的话
+- 每一句口播都要有任务和动作，没有就删
+- 默认规格缺货、不适合主要买家或明显不划算时，可以改推其他规格
+- 剧情人物说的话和展示的效果，同样要有依据
+- 员工使用说明书加入长版和手机录屏的说明
+
+**English summary**
+
+- Added a 60 to 90 second version built on a chain of buyer questions
+- Added the noticed-result Hook, the asked-for CTA, and filmed purchase steps
+- Added a line-by-line study table for supplied transcripts, plus price and stock checks before writing
+- Narration and on-screen text carry benefits only, while weaknesses go to the producer notes
+- Every line now needs a job and an action, and skit characters follow the same claim rules
+
 ## [0.9.1] - 2026-12-24
 
 **调整**

@@ -8,7 +8,7 @@ description: >-
   Route health, beauty, food, and other claim-sensitive products through stricter evidence checks.
 license: MIT
 metadata:
-  version: "0.9.1"
+  version: "0.10.0"
   language: zh-CN
 ---
 
@@ -36,6 +36,9 @@ Default to a complete draft of 30 to 40 seconds, or the equivalent spoken time i
 Let the body decide the length. Keep every shot under about 3.3 English words per second and leave room
 for silent beats. Add a 15–20 second cutdown when it helps the product.
 
+Write a long version of 60 to 90 seconds when buyers have at least three real doubts, such as a high
+price, a learning curve, or a choice between sizes or bundles. Build it as an objection chain in step 6.
+
 ## Mandatory workflow
 
 ### 1. Run the product intelligence gate
@@ -57,8 +60,15 @@ Separate the following evidence types.
 - Unknown. The page does not establish it.
 
 Page facts can be spoken as facts. Review language can guide hooks and objections. Inferences must be
-labelled as hypotheses. Unknown fields remain unknown. Use the default selected variant as the main
-script object and list other variants as later tests.
+labelled as hypotheses. Unknown fields remain unknown.
+
+Start from the default selected variant. Switch when it is sold out, when reviews show it does not fit
+the main buyer, or when another variant is clearly better value, and record the reason. List the other
+variants as later tests.
+
+Compare the price with two or three similar products on another marketplace, and note how many units the
+page shows as available. When the price is far above similar products or stock is thin, tell the user
+before they film and put it at the top of Part 2.
 
 If the product page is inaccessible, say which fields are missing and use only the title, URL, user
 brief, and supplied images. Do not invent price, reviews, offer terms, audience pain, or product
@@ -211,6 +221,8 @@ choose the engine from this product's own use and doubts.
 - **Mistake**. The creator got it wrong first, and the viewer watches the fix
 - **Challenge**. A limit, a bet, or a timer that can fail
 - **Mystery**. A strange object or result that is explained only near the end
+- **Curious friend**. Someone notices the result, wants it, and asks what a buyer would ask. Each answer
+  is shown with the product in hand and leads to the next question
 
 Run these tests on every body before returning it.
 
@@ -218,12 +230,28 @@ Run these tests on every body before returning it.
   answer it or raise a better one.
 - **Swap test**. If two body lines can trade places and nothing breaks, the body is a list. Rewrite it.
 - **So-what test**. After each fact, the viewer should know what changes for them. Cut facts that fail.
+- **Line-job test**. Give every line one job: raise a question, answer a doubt, show proof, or move toward
+  the purchase. Pair it with an action on the product or its result. Cut lines that have no job.
 - **Early-payoff test**. If the Hook's question is fully answered before the middle of the video, move the
   reveal later or open a new question.
 
 One quick run of short attributes is allowed, such as “No fluoride. No extra step.” It cannot carry the
 body. An experiment has to be tried before filming. Say so in the file, give the pass condition, and name
 the body to use if it fails.
+
+For a long version, use the curious friend and arrange the doubts in the order a buyer meets them. Read
+[references/objection-chain-skit-analysis.md](references/objection-chain-skit-analysis.md) first. Change the
+action, angle, or place every 5–8 seconds. A fact enters only when someone has just asked for it.
+
+Sell with positives. Narration, dialogue, and on-screen text carry benefits only.
+
+- Turn a known weakness into the useful option it points to. “It runs dark” becomes “there are two shades
+  lighter than Light.”
+- Let a character ask a doubt only when the honest answer is a benefit. Leave the others out of the script.
+- Leaving a weakness out never allows the opposite claim. When buyers report a color problem, do not say
+  the color is perfect on everyone.
+- Report weaknesses to the user in Part 2, with prepared replies for comments. Keep age, allergen, and
+  safety information on screen or in the caption when a viewer could be harmed without it.
 
 Build the demonstration around one contrast pair by default. Show the problem state, then repeat the
 same scene, framing, and action with the product solving it. A phone-case video drops the bare phone
@@ -244,15 +272,15 @@ video.
 Write shots that one person can film on a phone in a real home or workplace. Add studio gear, a second
 actor, or special props only when the angle depends on them.
 
-Give the spoken body no more than two product facts, each with an action and a visible detail. Put the
-rest on screen or leave them out. Write complete lines that a creator can say naturally.
+Give the spoken body no more than two product facts, each with an action and a visible detail. A long
+version may use one fact per question asked. Put the rest on screen or leave them out. Write complete lines that a creator can say naturally.
 
 When a reference-video framework is requested, combine three opening signals in the first 0–3 seconds
 when the product can support them.
 
 - Visual hook. A visible action, contrast, reaction, unusual object, satisfying motion, or unresolved state
 - Verbal or auditory hook. A short spoken line that opens a question or tension and uses an intentional emotional delivery, reaction, sound, or music beat when useful
-- Text hook. A brief safe-area line with one role. It adds context, a buyer benefit, or real social proof instead of repeating the spoken line
+- Text hook. A brief safe-area line with one role. It adds context, a buyer benefit, real social proof, or a strong verified offer instead of repeating the spoken line
 
 Use the Benjamin Jordan model when relevant. The visual layer should interrupt the feed pattern
 through movement, an unusual object or image, a satisfying action, an observable problem or desired
@@ -314,9 +342,18 @@ Write three CTAs in different styles and mark the one used in the script.
 - **Shrug**. Lower the stakes. “You were gonna buy one anyway. Might as well be the half-off one.”
 - **Right moment**. Show why now. “If your tube looks like this, it's time.”
 - **Story ending**. Let the plot sell it. “That was mine. Get two. Trust me.”
+- **Asked for**. The other person asks how to get it, and the answer is the CTA. “Okay, which one do I
+  get?” “The big one. Right here.”
 
 These are examples of style. Write new lines for each product. Use stock, liquidation, or
 price-restoration urgency only when the page or seller confirms it.
+
+When the page makes buyers choose a size, a bundle, or a coupon, add a few seconds of phone recording
+that picks the right option. Show only the step people get wrong, and cover names, addresses, and payment
+details.
+
+Bring the offer up early only when it is strong and verified, such as a real buy-one-get-one. Mention it
+once in passing within the first ten seconds or keep it in the title text, then return to it in the CTA.
 
 Use free shipping as a value point when it is visible. Paid shipping can stay in the evidence card
 and product-page screenshot while the spoken value stack focuses on what the buyer receives and why
@@ -413,6 +450,8 @@ the user provides Benjamin Jordan's 1,000-hook video or asks specifically for vi
 auditory, text, or buyer-targeting Hook lessons.
 Use [references/cj-weber-1000-video-analysis.md](references/cj-weber-1000-video-analysis.md) for contrast pairs,
 category patterns, and the follow-up plan after a video takes off.
+Use [references/objection-chain-skit-analysis.md](references/objection-chain-skit-analysis.md) for long
+versions, two-person question-and-answer scripts, and filmed purchase steps.
 
 ### 10. Score and revise before returning
 
@@ -437,6 +476,9 @@ When a reference video is available, analyze the complete accessible sequence. R
 opening promise, objection or situation, demonstration method, benefit translation, offer frame,
 shot rhythm, closing action, and iteration lesson. Transfer the mechanism and pacing. Rebuild the
 words, proof, and offer around the current product.
+
+When the user supplies the transcript of a selling video, fill in the line-by-line table in that file
+before writing. A video that already sells the same product or category teaches the most.
 
 If the requested video is Nick G's “I Studied 1,572 Viral TikTok Shop Affiliate Videos So You Don't
 Have To,” also read [references/nick-g-1572-video-analysis.md](references/nick-g-1572-video-analysis.md).
@@ -528,7 +570,8 @@ without turning the narration into a disclaimer list.
 Before returning the package, verify the following.
 
 - Product facts, review language, inferences, and unknowns are clearly separated
-- The default selected variant is the object of the main script
+- The script features the default variant, or the reason for choosing another one is recorded
+- The price was compared with similar products, and a large gap or thin stock was reported to the user
 - At least ten written reviews or questions were mined when accessible
 - The conversion brief names a target buyer, purchase moment, desire, objection, proof, and offer
 - Each major feature has a plain-language meaning, buyer benefit, likely audience, evidence source,
@@ -544,8 +587,11 @@ Before returning the package, verify the following.
 - The demonstration uses a real contrast pair, or names the proof type used instead
 - Personal-story lines are marked `[CREATOR FILL]` and have a fallback line
 - The body runs on one engine and passes the next-question, swap, so-what, and early-payoff tests
+- Every line has a job and an action
+- Narration and on-screen text carry benefits only, and no line claims the opposite of a known complaint
 - The biggest buying objection is answered inside the scene
-- The spoken body carries no more than two product facts, each with a consequence for the buyer
+- The spoken body carries no more than two product facts, each with a consequence for the buyer. In a long
+  version, every fact answers a question someone just asked
 - The value stack explains what the buyer receives, why it matters, proof, current reason, and risk
   reduction
 - The exact pack, price, shipping, and coupon status are clear when visible

@@ -18,10 +18,11 @@ Inspect the product page and build a commerce brief before drafting.
 | Visible proof | Demonstration, label, rating, review count, sold count, warranty, certification | observed |
 | Demonstrable actions | What a creator can show with the product in a home shoot | observed or inferred |
 | Friction | Price, shipping, variant choice, setup, fit, return terms, food or safety limits | observed or unknown |
+| Market check | Price of two or three similar products elsewhere, and units available on the page | observed, dated |
 | Claim gaps | Strong claims that lack test results, approval, or page evidence | unknown or flagged |
 
-Use the page's default selected variant as the script object. List other variants as options for later
-tests. Every field needs a source and a confidence label. Page facts can be spoken as facts. Review
+Start from the page's default selected variant and switch only for a recorded reason, as step 1 of
+[SKILL.md](../SKILL.md) describes. List other variants as options for later tests. Every field needs a source and a confidence label. Page facts can be spoken as facts. Review
 language can describe buyer sentiment. Inferences need to be labelled as hypotheses. Unknown fields
 stay unknown.
 
@@ -48,6 +49,12 @@ Create an objection map with these fields.
 
 Reviews are evidence of language and reported experience. They do not prove a universal product result.
 If reviews are inaccessible, mark the map as unknown and build a testable hypothesis from page facts.
+
+For a long version, put the doubts in the order a buyer meets them and skip the ones nobody raises.
+
+**What is it → Is it right for me, and which one → How do I use it → Is it a hassle → Is it worth the price → How do I buy it**
+
+Ask a question on camera only when the honest answer is a benefit. Keep the other doubts in the producer notes.
 
 ## 3. Conversion brief
 

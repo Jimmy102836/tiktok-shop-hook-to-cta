@@ -37,6 +37,16 @@ absolute superiority without evidence. Remove it or flag it for approval.
 - Check TikTok Shop's current content rules before using before-and-after footage for beauty, health,
   or weight-related products. When in doubt, contrast the process instead of the body or a symptom.
 
+## Skits and characters
+
+- A claim spoken by a character is still a claim. Keep it inside the same evidence boundary.
+- A result shown on a character must come from the product. Do not use filters, makeup, or lighting to
+  create it.
+- Lines such as “I bought it twice” or “I got both last time” must be true for the person saying them.
+- Pain-free, clinical-result, and doctor-recommended lines need evidence for this exact product. Do not
+  give medication advice.
+- Contrast the hassle with the easier way. Do not suggest that the viewer looks bad.
+
 ## Dental and oral-care examples
 
 Safer language includes the product's listed ingredients, fluoride-free status, fresh-breath
