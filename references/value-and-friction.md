@@ -76,12 +76,14 @@ Choose one urgency source that is real and visible.
 - Decision urgency. A clear comparison or friction question the viewer can resolve before checkout
 
 Do not create a countdown, low-stock claim, liquidation line, or “last chance” language from a normal
-price page. When no time-bound signal exists, use “check the current offer” and create urgency from
-the buyer's decision moment. Show the price or coupon on screen so the reason to act is concrete.
+price page. When no time-bound signal exists, create urgency from the buyer's own moment of need. Show the price or coupon on screen so the reason to act is concrete.
 
-The spoken CTA should combine a benefit and a current action when possible. Examples include “Tap to
-check the half-price pack while it is still showing” or “Tap to check the current coupon and final
-total.” Use a time phrase only when the page supports it.
+The spoken CTA should sound like the creator is still talking to a friend. Give one reason, such as the
+live markdown, and put the price, coupon, and shipping on screen. “This one's half off, right here” works
+better than reading out the whole offer. Use a time phrase only when the page supports it.
+
+When price is the main doubt, turn it into a cost per day or per use. Show how it was calculated in the
+producer notes and recalculate it when the price changes.
 
 ## Claim language in the spoken script
 

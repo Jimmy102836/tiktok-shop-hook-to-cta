@@ -54,6 +54,12 @@ npx skills@latest add Jimmy102836/tiktok-shop-hook-to-cta
 
 这个 skill 把 Hook 当成买家筛选器。前三秒同时考虑口播、字幕和画面动作。静音播放时也要成立，三层信息要互相补充，避免重复同一句话。视觉层优先使用移动、反应、不寻常物体、对比或可验证动作。口播和声音传递情绪并打开一个问题。字幕只承担上下文、买家利益或真实社会证明中的一个角色。播放量只代表触达，商品点击率、加购率和成交率用于判断是否吸引了正确买家。
 
+## 版本记录
+
+当前版本 `0.9.0`。body 围绕一个实验、争论或悬念推进，CTA 接着剧情说，拍摄人员只看第一部分的拍摄稿。新版样例见 [examples/ceelike-toothpaste.md](examples/ceelike-toothpaste.md)。
+
+每个版本改了什么，见 [CHANGELOG.md](CHANGELOG.md) 和 [Releases](https://github.com/Jimmy102836/tiktok-shop-hook-to-cta/releases)。
+
 ## 关键参考文件
 
 - [员工使用说明书 Markdown](docs/tiktok-shop-hook-to-cta-员工使用说明书.md)，适合拍摄、剪辑、审核和发布人员
@@ -69,6 +75,7 @@ npx skills@latest add Jimmy102836/tiktok-shop-hook-to-cta
 - `references/nick-g-1572-video-analysis.md` 记录 Hook、Story、Proof、CTA、内容形式和赢家复制
 - `references/nick-g-2176-hook-analysis.md` 记录六种 Hook、买家筛选逻辑和拍摄规则
 - `references/benjamin-jordan-hook-analysis.md` 记录三层 Hook、视觉打断、情绪声音、字幕角色和买家筛选检查
+- `references/cj-weber-1000-video-analysis.md` 记录对比演示、爆后跟进、好坏爆款判断和类目打法
 
 ## 设计边界
 

@@ -1,170 +1,124 @@
-# Sample run for CEELIKE toothpaste
+# 样例：CEELIKE 牙膏带货脚本
 
-> **How to read / 如何阅读**: `[INPUT]` is evidence to verify, `[DECISION]` is the selling strategy, `[SCRIPT]` is narration to record, `[SHOT]` is filming and editing direction, `[OFFER]` is live-offer wording, `[INTERNAL]` is review-only guidance, and `[TEST]` is experiment planning.
+- 这份样例展示第一部分“拍摄稿”应有的质量。学它的句子怎么一环扣一环，不要把鸡蛋实验、室友或台词套到别的商品上
+- 价格、销量和页面信息核对于 2026-12-24，不能直接用于发布
 
-This example uses facts visible on the supplied TikTok Shop page. It is a sample, not a universal
-claim template.
+> **怎么看**：英文是要说的话或要打的字幕，中文是拍摄说明，不用念。**方向一**一个人就能拍，**方向二**需要两个人。
 
-## [INPUT] Evidence card
+---
 
-> **Purpose / 用途**: Collect the page facts that the script is allowed to use.
-> **Use / 使用方法**: Recheck price, shipping, rating, and offer details before publishing.
+# 方向一：鸡蛋实验（推荐，39 秒）
 
-- Product name: CEELIKE Fluoride-Free Hydroxyapatite Toothpaste
-- Visible label: 7.5% nano-hydroxyapatite
-- Current page price: $15.99, shown against $31.98
-- Selected option: 1PC discount pack
-- Shipping: free shipping shown on the page
-- Rating and volume: 4.6 stars, 749 reviews, about 9.4K sold
-- Listed attributes: fluoride-free, antibacterial, fresh, adults
-- Missing proof: no controlled whitening test, no verified stock shortage, no clinical result
+> **这条 body 靠什么留人**：嘴里毛毛的是什么？→ 拿看得见的东西试给你看 → 会不会真刷掉？→ 我的牙呢？→ 贵不贵？→ 那你的牙呢？每一句都接着上一句的问题。
 
-## [INPUT] Review and objection map
+## [SCRIPT] 口播
 
-> **Purpose / 用途**: Show what buyers say and what doubts the video should answer.
-> **Use / 使用方法**: Treat missing review text as unknown and do not invent buyer quotes.
+“Run your tongue over your front teeth. Feel that fuzz?
 
-The supplied product-page capture exposed the rating and review count but did not provide ten
-readable review texts. Buyer wording is therefore marked unknown. The first test should treat
-“fluoride-free shoppers checking the ingredient label” as an inference and validate it through
-retention, comments, and product clicks.
+That’s last night, still sitting on your teeth.
 
-## [DECISION] Conversion brief
+So I left this egg in coffee overnight. Water on the left. CEELIKE on the right.
 
-> **Purpose / 用途**: Define the buyer, moment, desire, friction, proof, and claim boundary.
-> **Use / 使用方法**: Use this block to choose the angle and benefit language.
+Same egg. Same brush. Same thirty seconds.
 
-- Target buyer: adults comparing fluoride-free daily toothpaste, inferred from the selected product
-  attributes
-- Purchase moment: choosing a daily toothpaste while comparing ingredients and current offer
-- Problem or desire: wanting a clear formula description and a fresh-routine positioning
-- Desired practical outcome: an easy daily brushing choice with visible label information
-- Main objection: whether the product offers a clear reason to choose it beyond “fluoride-free”
-- Product mechanism: the label and brushing routine can be shown directly on camera
-- Visible proof: 7.5% nano-hydroxyapatite label, selected pack, price, free shipping, rating, and
-  review count
-- Current offer trigger: $15.99 shown against $31.98, with free shipping
-- Friction to remove: health claims are not clinically established on the page
-- Claim boundary: do not promise whitening, enamel repair, cavity treatment, or gum treatment
+Now my teeth. Oh, that’s smooth. That’s just-left-the-dentist smooth.
 
-## [DECISION] Angle score
+And while it cleans, you’re brushing with the mineral your enamel is made of. No fluoride. No burn. No extra step.
 
-> **Purpose / 用途**: Compare candidate selling angles before writing the control script.
-> **Use / 使用方法**: Use the primary angle for the control and the backup for a later test.
+And I did the math. It’s under thirty cents a day.
 
-| Angle | Pain relevance /30 | Visual proof /25 | Evidence /20 | Offer /15 | Audience /10 | Risk and friction | Total | Decision |
-| --- | ---: | ---: | ---: | ---: | ---: | --- | ---: | --- |
-| Label and daily-routine | 22 | 21 | 18 | 12 | 8 | low claim risk, moderate proof gap | 81 | primary |
-| Whitening result | 20 | 15 | 4 | 12 | 8 | high claim risk | 59 | reject |
-| Price and pack check | 15 | 17 | 18 | 14 | 7 | low risk, weaker desire | 71 | backup |
+Now run your tongue over yours again. Still fuzzy? Yeah. This one’s half off, right here.”
 
-## [DECISION] Selling hypothesis
+**中文意思**：舔一下门牙，毛毛的吧？那是昨晚留在你牙上的。所以我把这颗鸡蛋在咖啡里泡了一夜，左边用清水刷，右边用 CEELIKE。同一颗蛋，同一支牙刷，同样 30 秒。现在刷我的牙。哇，好滑，像刚洗完牙。而且你刷的就是牙釉质本身的那种矿物，无氟，不辣，也不用多一个步骤。我还算了一下，一天不到三毛钱（美元）。你再舔一下你自己的牙。还是毛毛的？是吧。这支现在半价，就在这儿。
 
-> **Purpose / 用途**: State why the chosen buyer should keep watching and click.
-> **Use / 使用方法**: Keep the sentence tied to visible proof and a real offer or friction reduction.
+## [SHOT] 分镜
 
-Adults comparing fluoride-free toothpaste will keep watching and click because the label gives them
-specific information to inspect, while the visible pack price and free shipping reduce the effort of
-checking the offer.
+| 时间 | 画面 | 口播 | 屏幕字幕 | 声音和剪辑 |
+| --- | --- | --- | --- | --- |
+| 0–3s | 没刷牙，脸贴镜子，舌头慢慢划过门牙，皱眉 | Run your tongue over your front teeth. Feel that fuzz? | do it. right now. | 没有音乐 |
+| 3–6s | 凑近镜头，一脸嫌弃 | That’s last night, still sitting on your teeth. | 🤢 | 停半拍再切 |
+| 6–11s | 从咖啡杯里捞出染成棕色的鸡蛋，中间贴胶带分两半，左边滴水，右边挤牙膏 | So I left this egg in coffee overnight. Water on the left. CEELIKE on the right. | water / CEELIKE | 鸡蛋出水的声音 |
+| 11–16s | 俯拍，两边各刷 30 秒并快放，冲水，**撕开胶带露出分界线**，停 1.5 秒 | Same egg. Same brush. Same thirty seconds. | 30 sec each side | 刷牙声，撕胶带时音乐停，揭晓后不说话 |
+| 16–21s | 回到第一个镜头的同一机位，刷牙快切，舌头再划一次，挑眉 | Now my teeth. Oh, that’s smooth. That’s just-left-the-dentist smooth. | same teeth, 2 min later | 音乐回来 |
+| 21–28s | 敲两下门牙，切管身 7.5%，再切正常刷牙 | And while it cleans, you’re brushing with the mineral your enamel is made of. No fluoride. No burn. No extra step. | 7.5% hydroxyapatite | 三个 “No” 各切一刀 |
+| 28–32s | 一枚 25 美分硬币和一枚 5 美分硬币，随手放在牙刷杯旁边 | And I did the math. It’s under thirty cents a day. | < 30¢ a day | 硬币落桌声 |
+| 32–39s | **回到第 1 行的机位**，凑近镜头等观众一秒，会心一笑，边说边把牙膏放到画面下方 | Now run your tongue over yours again. Still fuzzy? Yeah. This one’s half off, right here. | $15.99 · free shipping ↓ | “Still fuzzy?” 后停一秒，不要提高音量，结尾能接回开头循环播放 |
 
-## [DECISION] Recommended angle
+## 鸡蛋实验怎么做
 
-> **Purpose / 用途**: Explain why this angle is safer and more persuasive for the product.
-> **Use / 使用方法**: Use it as the creative brief for the recording.
+1. 白壳鸡蛋煮熟，放进浓咖啡里泡一夜。
+2. 中间贴一条胶带，两边用同一支软毛牙刷、同样力度，各刷 30 秒。先刷清水那边，再刷牙膏那边。
+3. 冲干净，撕胶带，**一镜到底拍下来**，不调色。
 
-An ingredient-label and daily-routine angle gives the product a visible opening and avoids claiming a
-clinical outcome that the page does not prove. The structure borrows the reference video's pattern
-of opening with a question, answering a doubt through a visible demo, stacking concrete routine
-benefits, showing a real price frame, and closing with a current-offer CTA.
+**先自己试一次再正式拍。** 我没有实测过，不保证分界线明显。右边没有明显更干净，就不要用这个实验，改拍方向二。
 
-## [SCRIPT] Main 30-second creator-ready script
+字幕角落加一行小字 `coffee-stained eggshell`。这个实验只说明能刷掉蛋壳上的咖啡渍，不能说成牙齿会变白。
 
-> **Purpose / 用途**: Provide the complete creator narration and filming sequence.
-> **Use / 使用方法**: Record the spoken draft, then follow the shot table for the visuals and overlays.
+---
 
-### [SCRIPT] Full spoken draft
+# 方向二：嘴硬的室友（36 秒）
 
-> **Purpose / 用途**: Give the creator the exact speaking order from Hook to CTA.
-> **Use / 使用方法**: Read naturally and update variable offer details before recording.
+> **这条 body 靠什么留人**：室友说出观众心里那句“牙膏不都一样吗”，一步步被打脸，最后把牙膏拿走。
 
-“If you are shopping for a fluoride-free toothpaste, pause and check the label. This is CEELIKE,
-and the package lists 7.5% nano-hydroxyapatite. The useful part is that you can see the formula
-detail before it goes into your daily routine. Squeeze it onto your brush, use it as your regular
-adult toothpaste, and keep the focus on the listing’s fluoride-free, fresh-breath, and antibacterial
-positioning. The 1PC discount pack is shown at $15.99 against a $31.98 reference price, with free
-shipping. The page shows 4.6 stars and about 9.4K sold. Tap the product card to check today’s price,
-pack size, and whether the current offer is still available.”
+A 是推荐的人，B 是室友或伴侣。
 
-### [SHOT] Shot-by-shot table
+## [SCRIPT] 对白和分镜
 
-> **Purpose / 用途**: Turn each spoken beat into a camera action, overlay, sound, and edit instruction.
-> **Use / 使用方法**: Film each row as a separate beat and use the final column to protect the conversion job of that beat.
+| 时间 | 画面 | 台词 | 屏幕字幕 | 声音和剪辑 |
+| --- | --- | --- | --- | --- |
+| 0–3s | A 对着镜子舔门牙，转头看 B | A: Run your tongue over your front teeth. Feel that fuzz? | do it. right now. | 没有音乐 |
+| 3–6s | B 照做，表情僵住 | B: Ew. I brushed last night. | he brushed. allegedly. | 停半拍 |
+| 6–9s | A 拿起 B 的旧牙膏，品牌遮住 | A: With the one you picked because it was blue. | caught | 快切 |
+| 9–12s | B 耸肩 | B: It’s toothpaste. They’re all the same. | be honest, you think this too | 停一下，让观众点头 |
+| 12–16s | A 敲敲自己的门牙 | A: What’s your enamel made of? B: Teeth? | 💀 | 安静一拍 |
+| 16–21s | A 把管身 7.5% 怼到镜头前 | A: Hydroxyapatite. Seven and a half percent, right here. Two minutes. Go. | the mineral enamel is made of | 牙膏啪一声放台面 |
+| 21–26s | B 刷牙快切，舔门牙，愣住，又舔一次 | B: Wait. Why is it so smooth? | he’s licking his teeth again | 音乐进 |
+| 26–31s | B 装作随口一问，A 憋笑 | B: How much is it? A: Like, under thirty cents a day. | $15.99 · free shipping | 快节奏 |
+| 31–36s | B 拿着牙膏走出画面，A 看镜头 | A: That was mine. Get two. Trust me. They’re half off right here. | hide the second one | 门关上，A 叹口气再开口，手指向下指 |
 
-| Time | Shot and action | Spoken line | On-screen text | Sound | Edit note | Beat purpose |
-| --- | --- | --- | --- | --- | --- | --- |
-| 0–2s | Push the tube into frame and point to the front label | “If you are shopping for a fluoride-free toothpaste, pause and check the label.” | “Fluoride-free?” | Short stop sound, then room tone | Start on motion and cut in before the hand stops | Stop the scroll with a buyer question |
-| 2–5s | Macro close-up of the 7.5% label, then cut to the presenter’s reaction | “This is CEELIKE, and the package lists 7.5% nano-hydroxyapatite.” | “7.5% nano-hydroxyapatite” | One light click on the label | Punch in on “7.5%” and change the text size | Add a second visual hook with the unusual ingredient label |
-| 5–8s | Hold the tube beside an adult toothbrush and a glass of water | “The real question is not just what is missing.” | “Look past the front claim” | Music drops under the line | Hold the frame for the objection, then cut on the next phrase | State the doubt without inventing a clinical comparison |
-| 8–11s | Squeeze a measured stripe onto the brush | “It is what the formula actually gives you for a daily routine.” | “Daily oral care” | Squeeze sound, close-mic if possible | Match-cut from the label to the brush | Turn the question into a visible product action |
-| 11–14s | Begin brushing, then cut to the tube and brush together | “Use it as your regular adult toothpaste, and keep the focus on the two points the listing highlights.” | “Adult formula · Fluoride-free” | Brushing sound under low music | Use two quick angles within the beat | Show use while naming supported positioning |
-| 14–17s | Quick cut from brushing to a clean tube beside a mint or water glass | “Fluoride-free and fresh breath.” | “Fresh breath positioning” | Small whoosh between angles | Let the text land after the spoken phrase | Translate the listed attribute into a simple routine benefit |
-| 17–20s | Point to the antibacterial wording on the page, then cut to the tube beside the brush | “Keep the focus on the listing’s fresh-breath and antibacterial positioning.” | “Page-listed positioning” | Music continues | Keep the product in frame while the line lands | Translate the listed attributes into a routine benefit |
-| 20–23s | Screen recording or printed card showing selected option, price, and shipping | “The 1PC discount pack is shown at $15.99 against a $31.98 reference price, with free shipping.” | “1PC · $15.99 · $31.98 reference · Free shipping” | Soft price pop | Highlight the current price first, then the reference price | Use real price anchoring and a concrete offer frame |
-| 23–26s | Zoom into rating and review count, then cut to the product tube | “The page shows 4.6 stars from 749 reviews and about 9.4K sold.” | “4.6★ · 749 reviews · About 9.4K sold” | Three short taps for each proof item | Keep “about” on screen with the sold count | Add page-level proof without making a product guarantee |
-| 26–28s | Presenter holds the tube toward the product card | “Check today’s price, pack size, and offer before ordering.” | “Check current offer” | Music rises slightly | Remove extra overlays so the action is clear | Give one clear shopping action |
-| 28–30s | End on the tube with the product-card area visible, then match-cut to the opening label | “Tap the product card to see whether this deal is still available.” | “Tap to check” | Button tap sound | Match the final label angle to the first frame for a loop | Close with a current, verifiable reason and a loopable end frame |
+如果 B 是女生，把字幕里的 he 改成 she。
 
-## [TEST] Challengers
+---
 
-> **Purpose / 用途**: Create controlled alternatives that test a different opening or sequence.
-> **Use / 使用方法**: Change one meaningful variable and keep the facts, offer, and CTA stable.
+# CTA 备选
 
-### Challenger A
+表里已经放了我最推荐的一种。同一条视频多录几个结尾，剪的时候挑最顺的。
 
-Keep the control body and CTA. Replace the opening with “Before you buy a fluoride-free toothpaste,
-zoom in on this number.” Use a macro label shot. The test variable is the proof-first hook. The
-primary metric is 1–3 second hold.
+**方向一**
 
-### Challenger B
+| 感觉 | 台词 | 画面 |
+| --- | --- | --- |
+| 回扣开头（已用） | Now run your tongue over yours again. Still fuzzy? Yeah. This one’s half off, right here. | 回到开头的镜头 |
+| 无所谓，反而可信 | It’s toothpaste. You were gonna buy one anyway. Might as well be the half-off one. | 耸肩，牙膏随手放下 |
+| 正好该换了 | If your tube looks like this, it’s time. This one’s half off, right here. | 举起挤扁的旧牙膏 |
 
-Keep the product facts, offer, and CTA. Replace the first body section with a price-and-pack frame.
-Open with the 1PC option, $15.99 price, and free shipping, then move to the label demo. The test
-variable is offer-first sequencing. The primary metric is product click-through rate.
+**方向二**
 
-## [INTERNAL] Scriptability score
+| 感觉 | 台词 | 画面 |
+| --- | --- | --- |
+| 牙膏被顺走（已用） | That was mine. Get two. Trust me. They’re half off right here. | B 拿着牙膏离开 |
+| 帮观众对付身边人 | If yours says they’re all the same, just leave this by the sink. Half off, right here. | 把牙膏悄悄放到洗手台上 |
+| B 自己打脸 | B: Okay, it’s not all the same. A: Told you. Half off, right here. | B 从门外探头进来 |
 
-> **Purpose / 用途**: Check whether the script is ready to record across Hook, relevance, proof, offer, and CTA.
-> **Use / 使用方法**: Revise the weakest areas before production. This score does not guarantee sales.
+**怎么念**：和前面同一个语气、同一个音量，别突然变成主播。手指自然往下指，不用喊 “tap the link”。
 
-- Hook specificity: 16/20
-- Buyer relevance: 16/20
-- Demonstration proof: 17/20
-- Objection answer: 13/15
-- Offer clarity: 14/15
-- CTA specificity: 9/10
-- Total: 85/100
+# 拍之前确认
 
-## [SCRIPT] CTA alternatives
+- [ ] **真实感受**：“smooth”“no burn”“just-left-the-dentist smooth” 要本人用过、真这么觉得才能说。不是的话，换成 “Okay. That’s clean.”，并去掉 “No burn.”
+- [ ] **价格**：发布当天仍是 $15.99、-50%、包邮
+- [ ] **30 美分怎么算的**：120g，每次用 1g，一天两次，可用 60 天，$15.99 ÷ 60 ≈ $0.27，未含税。价格变了要重算
+- [ ] **不说的话**：美白、修复牙釉质、抗敏、防蛀、比含氟牙膏好
+- [ ] 打开 TikTok 的带货内容披露
 
-> **Purpose / 用途**: Provide optional closing lines when the live offer or creator tone needs a variation.
-> **Use / 使用方法**: Choose one CTA per version and keep the action specific.
+# 怎么测
 
-- “Tap the product card and check whether the $15.99 offer and free shipping are still showing.”
-- “Open the product card to confirm the 1PC pack, current price, and available coupon.”
+两个方向开头和优惠相同，只有 body 不同，可以直接比。先看 6 秒后的留存，再用**商品点击率和成交**定输赢，不看播放量。
 
-## [SHOT] Production notes
+# 用到的商品事实
 
-> **Purpose / 用途**: List the clips, overlays, and publishing checks needed to execute the script.
-> **Use / 使用方法**: Treat this as the filming checklist and recheck live page details before posting.
-
-- Record the label close-up, brushing action, offer screen, rating screen, and final product-card
-  frame as separate clips.
-- Keep the product page visible only long enough to read the selected option, price, shipping, and
-  review signals.
-- Do not add a whitening result, enamel-repair result, cavity-treatment result, gum-treatment result,
-  or guaranteed fresh-breath duration.
-- If the price, shipping, reviews, or sold count changes, replace the overlays before publishing.
-- The 15–20 second cutdown should keep the label hook, brush action, current price, proof signal, and
-  CTA. Remove the antibacterial line unless the seller supplies approved evidence.
-
-
+| 事实 | 来源 |
+| --- | --- |
+| $15.99，划线价 $31.98，-50%，包邮，1PC(discount pack) | TikTok Shop 商品页 |
+| 7.5% nHAP，Fluoride-Free，Natural Peppermint，4.23 oz（120g） | 商品图管身 |
+| 羟基磷灰石是牙釉质中天然存在的矿物；刷后更顺滑干净 | 商品图 |
+| 牙釉质按重量约 96% 是矿物，主要是碳酸羟基磷灰石 | [StatPearls](https://www.ncbi.nlm.nih.gov/books/NBK570590/) |

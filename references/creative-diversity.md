@@ -26,6 +26,8 @@ repeating the same sentence pattern.
     the product supports it.
 12. **Comment prompt**. Use a real supplied comment or write a clearly labelled question template.
     Do not present a fabricated comment as a real viewer statement.
+13. **Same-scene contrast**. Open on the problem going wrong, then repeat the exact scene with the
+    product in place.
 
 ## Diversity gate
 
@@ -60,7 +62,9 @@ Views are a reach diagnostic and cannot select the winner by themselves.
 
 ## Body architecture menu
 
-Vary the body as well as the first line.
+Vary the body as well as the first line. Whatever form it takes, the body needs an engine and has to pass
+the body tests in step 6 of [SKILL.md](../SKILL.md). Do not reuse the same experiment, skeptic character,
+or CTA style in consecutive scripts for one account.
 
 - **Audit**. The creator checks a product against a short buying scorecard.
 - **Mini-story**. A recognizable problem leads to a product decision and payoff.
@@ -78,11 +82,16 @@ Vary the body as well as the first line.
   routine, or “choose by the label” scorecard. Keep health language conservative.
 - Drinks and snacks. Flavor draft, pour reaction, pack restock, desk or gym-bag situation, label quiz,
   or price-per-pack decision. Keep energy and health outcomes inside the evidence boundary.
-- Cleaning and tools. Mess challenge, timed method, side-by-side process, or skeptical roommate skit.
-- Beauty and personal care. Routine interruption, texture test, shade or step decision, or objection
-  reply. Avoid universal appearance promises.
-- Apparel. Outfit problem, fit check, movement test, packing scene, or size objection.
-- Electronics. Frustration scene, setup race, feature scorecard, compatibility check, or desk reset.
+- Home goods, cleaning, and tools. Mess challenge in a real home, same-spot before and after, timed
+  method, or skeptical roommate skit.
+- Beauty and personal care. Real visible change, routine interruption, texture test, shade or step
+  decision, or objection reply. Avoid universal appearance promises.
+- Apparel. One item in several outfits, outfit problem, fit check, movement test, packing scene, or
+  size objection.
+- Electronics. Frustration scene, verified value comparison with a pricier option, setup race,
+  compatibility check, or desk reset.
+- Health and wellness. The creator's own story, daily routine, label check, or objection reply. Mark
+  personal details `[CREATOR FILL]`.
 
 ## Creative review
 
@@ -93,4 +102,5 @@ Before returning the scripts, answer these questions.
 - Does the script use the product's strongest visual behavior?
 - Does the creator have a role, decision, or action to perform?
 - Are the two challenger versions genuinely different in mechanism?
+- If this account's recent scripts used the same problem scene or contrast setup, has this one changed?
 - Are the claims still bounded by the evidence card?

@@ -8,6 +8,7 @@ Turn a TikTok Shop product link into a creator-ready selling package from Hook t
 
 - [English documentation](README.en.md)
 - [中文说明](README.zh-CN.md)
+- [Changelog / 版本记录](CHANGELOG.md)
 
 ## Contact / 联系方式
 

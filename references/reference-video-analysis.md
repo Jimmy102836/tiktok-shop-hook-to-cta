@@ -55,8 +55,8 @@ close should explain why the viewer should act now and what to tap.
   approved test result, or clearly labelled creator observation.
 - Use flash-sale, coupon, low-stock, liquidation, or price-restoration language only when the current
   page or seller confirms it.
-- End with one action. “Tap the product card and check today’s offer” is clearer than several
-  competing instructions.
+- End with one clear next step in the creator's normal voice. Several competing instructions or a sudden
+  change to an announcer tone weaken the close.
 - Test the opening, pacing, demo clarity, and CTA as separate variables during later iterations.
 
 ## Analysis fields

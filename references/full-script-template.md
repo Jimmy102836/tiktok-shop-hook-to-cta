@@ -5,6 +5,11 @@
 > **Use / 使用方法**: Keep the labels, replace the blanks, and make every section understandable
 > to a creator, editor, or reviewer who did not see the research process.
 
+Order the finished file in two parts. Part 1 is the shooting sheet and holds the narration, shot table,
+challengers, CTA options, props, personal-truth checks, and posting-day offer checks. Part 2 holds every
+`[INPUT]`, `[DECISION]`, `[INTERNAL]`, and `[TEST]` block in short form. The blocks below are listed in
+working order, not in output order.
+
 ## How to read this file
 
 > **Purpose / 用途**: Tell the reader what each kind of block is for before they reach the script.
@@ -28,7 +33,7 @@ Every major heading below must use a tag and include the following two lines.
 ```
 
 Use this template when a user provides a product link and wants a creator-ready selling draft. Keep
-facts, review language, inferences, and unknowns separate. The template is designed for a 30-second
+facts, review language, inferences, and unknowns separate. The template is designed for a 30 to 40 second
 control script with two lightweight challengers.
 
 ## [INPUT] Commerce brief
@@ -82,8 +87,8 @@ control script with two lightweight challengers.
 | --- | --- | --- | --- | --- |
 |  |  |  |  |  |
 
-Include at least three buyer benefits in the spoken draft. Translate each major feature into a
-benefit line that explains what the buyer can do, feel, decide, or avoid.
+List at least three buyer benefits here. The spoken draft carries only the ones the central scene can show,
+each as something the buyer can do, feel, decide, or avoid.
 
 ## [DECISION] Angle score
 
@@ -141,6 +146,9 @@ whether the Hook found qualified buyers.
 | Challenger A |  |  |  |  | product CTR / add-to-cart / conversion |
 | Challenger B |  |  |  |  | product CTR / add-to-cart / conversion |
 
+Final question for every row. Would someone who loves this video also want to buy this product? If the
+answer is no, rewrite the Hook.
+
 ## [DECISION] Content format
 
 > **Purpose / 用途**: Choose the production style that best matches the product, buyer, and available proof.
@@ -155,9 +163,16 @@ whether the Hook found qualified buyers.
 > **Purpose / 用途**: Give the creator the complete narration in speaking order from Hook through CTA.
 > **Use / 使用方法**: Read it aloud at a natural pace, adjust wording for the creator's voice, and keep the facts inside the evidence boundary.
 
-Write the complete narration in the order the creator will say it. Include the hook, buyer
-qualification, objection or situation, demonstration transitions, feature-to-benefit lines, proof,
-offer, friction removal, and CTA. Add word count and estimated duration.
+Write the complete narration in the order the creator will say it, from Hook to stakes, central scene,
+payoff, one or two product facts, the biggest doubt, and CTA. Add word count and estimated duration.
+
+Check the body before writing the shot table.
+
+| Line | Question now in the viewer's head | How the next line answers or raises it |
+| --- | --- | --- |
+|  |  |  |
+
+Keep this check in the working notes. Do not put it in Part 1.
 
 ## [SHOT] Control shot table
 
@@ -166,17 +181,23 @@ offer, friction removal, and CTA. Add word count and estimated duration.
 
 | Time | Shot and action | Spoken line | On-screen text | Sound | Edit note | Beat purpose |
 | --- | --- | --- | --- | --- | --- | --- |
-| 0–1s |  |  |  |  |  | visual interruption |
-| 1–3s |  |  |  |  |  | promise and open loop |
-| 3–6s |  |  |  |  |  | buyer qualification and resistance |
-| 6–9s |  |  |  |  |  | demonstration method |
-| 9–12s |  |  |  |  |  | first visual reset |
-| 12–15s |  |  |  |  |  | visible product action |
-| 15–18s |  |  |  |  |  | feature to buyer outcome |
-| 18–21s |  |  |  |  |  | second benefit and proof |
-| 21–24s |  |  |  |  |  | social proof or label |
-| 24–27s |  |  |  |  |  | price, pack, or friction removal |
-| 27–30s |  |  |  |  |  | CTA and loopable end frame |
+| 0–3s |  |  |  |  |  | Hook, with the problem state visible |
+| 3–6s |  |  |  |  |  | stakes for the viewer |
+| 6–11s |  |  |  |  |  | central scene, set up the test or conflict |
+| 11–16s |  |  |  |  |  | central scene, reveal, then a silent beat |
+| 16–21s |  |  |  |  |  | payoff on a person, same framing as the problem |
+| 21–28s |  |  |  |  |  | one or two product facts and what they mean |
+| 28–32s |  |  |  |  |  | biggest doubt answered |
+| 32–37s |  |  |  |  |  | CTA that continues the scene, loopable end frame |
+
+## [SCRIPT] CTA options
+
+> **Purpose / 用途**: Give the editor three endings that sound different.
+> **Use / 使用方法**: Record all three in the same voice as the rest of the video and keep the most natural one.
+
+| Style | Line | Action on screen | Used in the control |
+| --- | --- | --- | --- |
+| callback / shrug / right moment / story ending |  |  | yes / no |
 
 ## [SHOT] Proof sequence
 
@@ -185,7 +206,14 @@ offer, friction removal, and CTA. Add word count and estimated duration.
 
 | Time | Proof type | What is visible | Spoken claim | Evidence source | Claim boundary |
 | --- | --- | --- | --- | --- | --- |
-|  | Use / label / review / comparison / before-after / offer |  |  |  |  |
+|  | Contrast / use / label / review / comparison / before-after / offer |  |  |  |  |
+
+Contrast pair
+
+- Problem state. What goes wrong without the product
+- Solved state. The same scene, framing, and action with the product
+- What stays identical between the two shots
+- Type. Result / process / choice / none, with the reason
 
 ## [DECISION] Benefit translation check
 
@@ -226,7 +254,7 @@ offer, friction removal, and CTA. Add word count and estimated duration.
 - Exact page signal
 - Spoken wording
 - On-screen proof
-- CTA action
+- CTA line. One reason only, in the creator's normal voice
 - Time phrase allowed. yes / no
 
 ## [TEST] Challenger notes
@@ -235,7 +263,7 @@ offer, friction removal, and CTA. Add word count and estimated duration.
 > **Use / 使用方法**: Keep product facts, offer, and CTA stable unless the changed variable is explicitly named.
 
 - Challenger A changes only the opening hook and first visual. Keep the body, offer, and CTA.
-- Challenger B changes only the first body angle. Keep the product facts, offer, and CTA.
+- Challenger B replaces the body with a different engine. Keep the Hook, product facts, and offer.
 - State the hypothesis and success metric for each version.
 
 Choose a different body architecture for each challenger when the product supports it. Useful forms
@@ -263,7 +291,7 @@ and proof ladder.
 | --- | --- | --- | --- | --- | --- |
 | Control |  |  | 1–3s hold | product CTR / add-to-cart / conversion |  |
 | Challenger A | Hook visual or first frame |  | 1–3s hold | product CTR / add-to-cart / conversion |  |
-| Challenger B | Hook delivery or first body angle |  | 1–3s hold | product CTR / add-to-cart / conversion |  |
+| Challenger B | Body engine |  | 1–3s hold | product CTR / add-to-cart / conversion |  |
 
 Select the winner using the qualified metric after the video reaches a reasonable delivery level.
 Do not select a Hook on views alone when it attracts weak product clicks or checkout behavior.
@@ -286,6 +314,17 @@ the earliest drop.
 | --- | --- | --- | --- | --- | --- |
 | Control |  |  |  |  |  |
 | Challenger |  |  |  |  |  |
+
+## [TEST] Follow-up plan
+
+> **Purpose / 用途**: Turn the attention from a video that took off into orders during the following week.
+> **Use / 使用方法**: Leave this out until a video takes off and its comments show purchase intent. Use real comments and reviews only.
+
+| Day | Real comment or review used | Opening line | Product action | Direct CTA | Metric |
+| --- | --- | --- | --- | --- | --- |
+| 2–3 | most common question |  |  |  | product clicks / orders |
+| 4–5 | strongest purchase objection |  |  |  | product clicks / orders |
+| 6–7 | review, testimonial, or creator feedback |  |  |  | product clicks / orders |
 
 ## [TEST] Winner replication plan
 

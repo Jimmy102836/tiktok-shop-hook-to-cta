@@ -8,7 +8,7 @@ description: >-
   Route health, beauty, food, and other claim-sensitive products through stricter evidence checks.
 license: MIT
 metadata:
-  version: "0.7.0"
+  version: "0.9.0"
   language: zh-CN
 ---
 
@@ -32,9 +32,9 @@ asking for a long brief. Ask a focused question only when a missing detail chang
 market, language, or allowed claim. Use the URL region and listing language to infer the market. A US
 listing normally receives an English spoken script with analysis in the user's language.
 
-Default to a 30-second complete draft with roughly 70–90 English words or the equivalent spoken time
-in the target language. Add a 15–20 second cutdown when it helps the product. Choose 20, 30, or 45
-seconds when product complexity and proof requirements make another length more useful.
+Default to a complete draft of 30 to 40 seconds, or the equivalent spoken time in the target language.
+Let the body decide the length. Keep every shot under about 3.3 English words per second and leave room
+for silent beats. Add a 15–20 second cutdown when it helps the product.
 
 ## Mandatory workflow
 
@@ -111,8 +111,11 @@ A strong benefit follows this chain.
 **Feature → What happens or why it matters → Buyer outcome → Footage proof**
 
 A listing attribute by itself is not a buyer benefit. Translate it into a concrete outcome and assign
-an action or visual detail that lets the viewer understand it. Every script must state at least three
-buyer benefits in plain language. A feature can appear only after its benefit is clear.
+an action or visual detail that lets the viewer understand it. Work out at least three buyer benefits in
+the brief. In the script, let them come through the scene instead of reading them out as a list.
+
+Lead with the benefit the buyer can see, feel, or use right away. Put long-term benefits second and
+keep them inside the claim boundary.
 
 ### 4. Score candidate angles
 
@@ -156,14 +159,24 @@ Treat visual stopping power and qualified-buyer relevance as separate decisions.
 views through unrelated controversy, celebrity curiosity, or shock without a product proof path is
 not a winning Hook.
 
-Route by product type when useful.
+Run one last check on every Hook and on the finished control script, with or without a reference
+video. **Would someone who loves this video also want to buy this product?** If the answer is no,
+rewrite it, however many views it might get.
+
+Route by product type. Start from the pattern below, then let the product evidence override it. Read
+[references/cj-weber-1000-video-analysis.md](references/cj-weber-1000-video-analysis.md) for the limits on each
+pattern.
 
 - Food and drinks. Taste, occasion, label, pack, and sensory action
-- Tools and cleaning. Visible mess, method, result, and time or effort saved
-- Beauty and personal care. Routine, texture, application, objection, and appearance language
-- Apparel. Fit, occasion, fabric, movement, and sizing friction
-- Electronics. Problem scene, feature demo, compatibility, setup, and price
-- Dental, wellness, and regulated products. Label, routine, approved evidence, and conservative claims
+- Home goods, tools, and cleaning. The mess or hassle in a real home, then the same spot after use
+- Beauty and personal care. A real change the viewer can see now, plus texture and application
+- Apparel. One item styled in several outfits, plus fit, movement, and sizing friction
+- Electronics. The current frustration, then the fix, or a value comparison with a pricier option
+  whose price and specifications are verified
+- Health, wellness, and dental. A genuine creator story, label, routine, and approved evidence
+
+Never write a personal experience on the creator's behalf. Mark the story line `[CREATOR FILL]`, say
+what real detail belongs there, and add a fallback line that makes no personal claim.
 
 ### 5. Form the selling hypothesis
 
@@ -176,21 +189,63 @@ The hypothesis must name the buyer, the buying reason, the proof, and the offer 
 
 ### 6. Build the control script
 
-Use this sequence for a 30-second draft.
+Use this sequence. Timings are a guide for a draft of about 36 seconds.
 
 | Timing | Beat | Required work |
 | --- | --- | --- |
-| 0–1s | Visual interruption | A pattern-breaking movement, reaction, unusual object, contrast, camera break, or visible problem with one unresolved detail |
-| 1–3s | Promise and open loop | A specific question or reason for the target buyer to continue |
-| 3–6s | Buyer qualification and resistance | Who this is for and the doubt, situation, or price assumption |
-| 6–15s | Demonstration | A clear method with two to four visible product actions |
-| 15–23s | Benefit translation | Feature to mechanism to buyer outcome, with a matching visual for each major point |
-| 23–27s | Proof and friction removal | Review language, label, price, pack, shipping, coupon, fit, setup, or safety detail |
-| 27–30s | CTA | One action and one current reason to act |
+| 0–3s | Hook | A pattern-breaking first frame and one question or action the target buyer cannot ignore |
+| 3–6s | Stakes | What the Hook means for the viewer personally, said in one line |
+| 6–16s | Central scene | One experiment, argument, or event whose outcome the viewer does not know yet |
+| 16–21s | Payoff | The outcome lands on a person, with a reaction and a short silence |
+| 21–28s | Why this product | One or two facts, each with what it means for the buyer |
+| 28–32s | Biggest doubt | The main objection answered with a number, an action, or a line of dialogue |
+| 32–37s | CTA | The scene continues and points to the product, with one reason to buy now |
 
-Every major feature needs an action, a visible detail, and a spoken line. Keep the spoken draft
-around 70–90 English words for 30 seconds when the format is English. Write complete lines that a
-creator can say naturally.
+#### Write a body that pulls the viewer forward
+
+A strong Hook followed by a list of attributes loses the viewer. Build the body around one engine and
+choose the engine from this product's own use and doubts.
+
+- **Experiment**. Test something visible, with a fair comparison and a reveal
+- **Skeptic**. Someone says the doubt the buyer is thinking and is won over step by step
+- **Mistake**. The creator got it wrong first, and the viewer watches the fix
+- **Challenge**. A limit, a bet, or a timer that can fail
+- **Mystery**. A strange object or result that is explained only near the end
+
+Run these tests on every body before returning it.
+
+- **Next-question test**. After each line, write the question now in the viewer's head. The next line must
+  answer it or raise a better one.
+- **Swap test**. If two body lines can trade places and nothing breaks, the body is a list. Rewrite it.
+- **So-what test**. After each fact, the viewer should know what changes for them. Cut facts that fail.
+- **Early-payoff test**. If the Hook's question is fully answered before the middle of the video, move the
+  reveal later or open a new question.
+
+One quick run of short attributes is allowed, such as “No fluoride. No extra step.” It cannot carry the
+body. An experiment has to be tried before filming. Say so in the file, give the pass condition, and name
+the body to use if it fails.
+
+Build the demonstration around one contrast pair by default. Show the problem state, then repeat the
+same scene, framing, and action with the product solving it. A phone-case video drops the bare phone
+first, then repeats the same drop with the case on.
+
+- Put the problem state on screen in the first three seconds when the product allows it. Start the
+  demonstration by about second six and hold the reveal until the middle of the video.
+- Make the difference large enough to read with the sound off.
+- Film both halves for real, with the actual product and matching conditions.
+- When a real result cannot be filmed or the outcome claim is unsupported, contrast the process
+  instead, such as the steps, clutter, time, or guesswork the buyer deals with now.
+- When no contrast fits, name the proof type used instead and say why.
+
+The contrast pair is the proof, not a fixed opening. Take the problem scene from this product's own
+use situation and keep varying the Hook mechanism, so different products do not end up with the same
+video.
+
+Write shots that one person can film on a phone in a real home or workplace. Add studio gear, a second
+actor, or special props only when the angle depends on them.
+
+Give the spoken body no more than two product facts, each with an action and a visible detail. Put the
+rest on screen or leave them out. Write complete lines that a creator can say naturally.
 
 When a reference-video framework is requested, combine three opening signals in the first 0–3 seconds
 when the product can support them.
@@ -210,8 +265,8 @@ buyer's decision.
 Put the three signals in the Hook slate and the first shot rows. Do not force a visual stunt that the
 product cannot support. Keep one clear question and one proof path.
 
-Do not stack features as a list. For each major feature, write one benefit line that answers what it
-helps the buyer do, feel, decide, or avoid in the intended buying moment. Use feature-to-benefit
+For each product fact that stays in the body, write one benefit line that answers what it helps the
+buyer do, feel, decide, or avoid in the intended buying moment. Use feature-to-benefit
 transitions such as “That means…,” “So you can…,” or “The useful part is…” when they sound natural.
 
 Vary the body architecture when producing challengers or multiple product scripts. Choose from an
@@ -224,9 +279,10 @@ strongest visual behavior.
 Return one primary control and two challengers.
 
 - Control. The highest-scoring angle with the full body, offer, and CTA.
-- Challenger A. Keep the body and CTA. Change only the first three seconds to a problem or POV hook.
-- Challenger B. Keep the product facts and CTA. Change only the first body section to a demonstration,
-  objection, or value angle.
+- Challenger A. Keep the body and CTA. Change only the first three seconds to a problem or POV hook. When
+  the CTA calls back to the Hook, adapt that one line as well.
+- Challenger B. Keep the Hook, product facts, and offer. Replace the whole body with a different engine,
+  such as a solo experiment against a two-person argument. Its CTA continues its own scene.
 
 For each version state the hypothesis, target buyer, changed variable, and success metric. A test
 should change one meaningful variable at a time.
@@ -243,8 +299,24 @@ Before the CTA, answer the most relevant questions visible on the page.
 - Usage, fit, setup, storage, or compatibility
 - Return, food-safety, or age limitation
 
-Use “check today’s offer” or “check whether the coupon is available” when the offer can vary. Use
-stock, liquidation, or price-restoration urgency only when the page or seller confirms it.
+Write the CTA as the last line of the scene, not as an announcement after it.
+
+- Keep the same person, voice, and volume as the rest of the video.
+- Give one reason to buy now. Put price, shipping, and other offer details in on-screen text.
+- Make it clear where to buy with a short phrase such as “right here” and a downward gesture.
+- Read it aloud. If a friend would not say it across a table, rewrite it. Stacked offers and lines such
+  as “Tap the product link and get yours today” usually fail this test.
+
+Write three CTAs in different styles and mark the one used in the script.
+
+- **Callback**. Return to the Hook. “Now run your tongue over yours again. Still fuzzy? This one's half
+  off, right here.”
+- **Shrug**. Lower the stakes. “You were gonna buy one anyway. Might as well be the half-off one.”
+- **Right moment**. Show why now. “If your tube looks like this, it's time.”
+- **Story ending**. Let the plot sell it. “That was mine. Get two. Trust me.”
+
+These are examples of style. Write new lines for each product. Use stock, liquidation, or
+price-restoration urgency only when the page or seller confirms it.
 
 Use free shipping as a value point when it is visible. Paid shipping can stay in the evidence card
 and product-page screenshot while the spoken value stack focuses on what the buyer receives and why
@@ -259,12 +331,22 @@ on-screen text or the offer notes so the narration can stay focused on value and
 Select one real urgency source before writing the CTA. It can be a current markdown, visible coupon,
 seller-confirmed availability change, purchase-moment need, or a decision the viewer can resolve
 before checkout. A normal price page does not justify countdowns, low-stock language, liquidation
-claims, or “last chance” wording. When no time-bound signal exists, use “check the current offer” and
-make the buyer's decision moment the reason to act.
+claims, or “last chance” wording. When no time-bound signal exists, make the buyer's own moment of need
+the reason to act.
 
 ### 9. Return the creator package
 
-The default output contains these sections.
+Split the file into two parts.
+
+- **Part 1, shooting sheet**. Everything the creator and editor need and nothing else. The narration with
+  its meaning in the user's language, the shot table, the challengers, the CTA options, props, the lines
+  that must be personally true, and the offer checks for posting day.
+- **Part 2, notes for the producer**. Evidence, buyer, angles, Hook slate, testing, and claim review.
+
+Say at the top that filming staff only read Part 1. Keep Part 2 short, with one table or a few lines per
+item, and merge or skip items that have nothing useful to say. Read
+[examples/ceelike-toothpaste.md](examples/ceelike-toothpaste.md) for the expected quality of Part 1. Learn
+how its lines connect. Do not reuse its scenes, jokes, or wording for another product.
 
 Every generated Markdown file must be self-explanatory. Start it with a short **How to read this
 file** legend, then add a one-line **Purpose / 用途** note under every major heading. Use the tags
@@ -292,6 +374,8 @@ Use a short purpose note for every table as well when a file contains several ta
 spoken draft and shot table visually separate from internal notes. Never make the creator guess
 whether a line is narration, on-screen text, an edit instruction, or a compliance reminder.
 
+Cover these items across the two parts.
+
 1. Commerce brief with source and confidence labels
 2. Review and objection map
 3. Conversion brief
@@ -301,7 +385,7 @@ whether a line is narration, on-screen text, an edit instruction, or a complianc
 7. Five hook options tied to the chosen angle
 8. Full control script with word count and estimated duration
 9. Shot-by-shot table with time, action, spoken line, on-screen text, sound, edit note, and beat purpose
-10. Challenger A and Challenger B with the changed variable
+10. Challenger A and Challenger B with the changed variable, plus three CTA options
 11. Props and footage checklist
 12. Caption and search keywords
 13. Offer, friction, and claim review
@@ -312,7 +396,7 @@ whether a line is narration, on-screen text, an edit instruction, or a complianc
 18. Optional reference-video pattern notes
 19. Hook stack and selected content format when a reference video is used
 20. Hook buyer-fit check with wrong-view risk and conversion metric
-21. Winner replication plan when performance data identifies a winning version
+21. Follow-up plan and winner replication plan when performance data identifies a winning version
 
 Use [references/full-script-template.md](references/full-script-template.md) for the production table.
 Use [references/value-and-friction.md](references/value-and-friction.md) for feature interpretation,
@@ -327,19 +411,22 @@ to the 2,176-hook study or asks for a stronger Hook system.
 Use [references/benjamin-jordan-hook-analysis.md](references/benjamin-jordan-hook-analysis.md) when
 the user provides Benjamin Jordan's 1,000-hook video or asks specifically for visual, verbal,
 auditory, text, or buyer-targeting Hook lessons.
+Use [references/cj-weber-1000-video-analysis.md](references/cj-weber-1000-video-analysis.md) for contrast pairs,
+category patterns, and the follow-up plan after a video takes off.
 
 ### 10. Score and revise before returning
 
 Score the control script from 0 to 100.
 
-- Hook specificity 20
-- Buyer relevance 20
-- Demonstration proof 20
+- Hook specificity 15
+- Buyer relevance 15
+- Body momentum 25. Each line makes the viewer need the next one
+- Demonstration proof 15
 - Objection answer 15
-- Offer clarity 15
-- CTA specificity 10
+- Offer clarity 5
+- CTA naturalness 10
 
-If the score is below 70, revise the weakest two areas before returning it. Keep claim risk and page
+If the score is below 70, or body momentum is below 18, revise before returning it. Keep claim risk and page
 friction as separate warnings. The score reflects test readiness and script quality. It does not
 predict guaranteed sales.
 
@@ -371,6 +458,11 @@ Use its three-layer Hook model, pattern-interruption examples, emotion and open-
 roles, and buyer-fit conversion gate. Treat the video's revenue, view counts, research count, and
 specific examples as case evidence, never as proof for the new product.
 
+If the requested video is C.J. Weber's “I Analyzed 1,000 Viral TikTok Shop Affiliate Videos, Here's What
+Actually Works,” read [references/cj-weber-1000-video-analysis.md](references/cj-weber-1000-video-analysis.md).
+Its contrast, buyer-question, direct-CTA, and category rules already apply to every script. Treat its
+view ranges, commission rate, and algorithm explanations as the speaker's claims.
+
 Do not copy the reference video's wording, identity, performance numbers, inventory language, or
 product claims. A reference video's sales or view count is case evidence about that video. It is not
 an outcome promise for the new product.
@@ -394,6 +486,29 @@ stage and change one variable in the next version.
 
 Track 1-second hold, 3-second hold, 6-second retention, average watch time, completion rate, product
 click-through rate, add-to-cart rate, conversion rate, and repeated comment objections when available.
+
+### Follow-up plan when a video takes off
+
+Use this when a video runs clearly above the account's usual views or sales. Read the comments first.
+
+- Purchase intent. People ask where to buy, which size or color, when it restocks, or whether it is
+  worth the price. Start the follow-up plan.
+- Off-topic. People argue, joke, or talk about something other than the product. Do not follow up or
+  replicate. Rewrite the buyer signal first.
+
+| Day | Video | Job |
+| --- | --- | --- |
+| 2–3 | Reply to the most common question | Remove the missing information that blocks the order |
+| 4–5 | Reply to the strongest purchase objection | Answer the doubt with a demonstration |
+| 6–7 | Real reviews, testimonials, or creator feedback | Support the decision with social proof |
+
+These viewers are already warm. Open with the question, show the product at once, and sell more directly
+than in the first video. Judge follow-ups by product clicks and orders, not views. When posting slots are
+limited, publish follow-ups before new variations of the winner. Check the account's shoppable-video
+limit before scheduling.
+
+Use real comments and reviews only. When none are supplied, ask for them or write templates that are
+clearly labelled as templates.
 
 ## Claim safety
 
@@ -425,13 +540,17 @@ Before returning the package, verify the following.
 - When the Benjamin Jordan model is used, every Hook has a pattern-interruption action, an emotional
   or open-loop cue, a text role, and a buyer-fit note
 - The Hook slate separates raw attention from qualified-buyer relevance and names a conversion metric
-- The body answers a real objection or situation before stacking features
-- Every major feature follows feature to mechanism to buyer outcome to footage proof
-- At least three buyer benefits are stated in plain language
+- Someone who loves the video would also want to buy the product
+- The demonstration uses a real contrast pair, or names the proof type used instead
+- Personal-story lines are marked `[CREATOR FILL]` and have a fallback line
+- The body runs on one engine and passes the next-question, swap, so-what, and early-payoff tests
+- The biggest buying objection is answered inside the scene
+- The spoken body carries no more than two product facts, each with a consequence for the buyer
 - The value stack explains what the buyer receives, why it matters, proof, current reason, and risk
   reduction
 - The exact pack, price, shipping, and coupon status are clear when visible
-- The CTA names one action and one current reason to act
+- The CTA continues the scene in the same voice, gives one current reason, and shows where to buy
+- Part 1 can be filmed without reading Part 2
 - Control and challengers change one meaningful variable at a time
 - Health, food, beauty, and regulated claims stay inside the evidence boundary
 - The script can be spoken within the target duration

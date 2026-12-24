@@ -64,6 +64,15 @@ The text layer adds context, a buyer benefit, or real social proof. The layers m
 off and carry different information instead of repeating the same sentence. Views indicate reach.
 Product CTR, add-to-cart and conversion judge whether the Hook found qualified buyers.
 
+## Version history
+
+The current version is `0.9.0`. Bodies run on one experiment, argument, or open question, CTAs continue the scene, and
+filming staff only read the shooting sheet. See the new example in
+[examples/ceelike-toothpaste.md](examples/ceelike-toothpaste.md).
+
+Changes in every version are listed in [CHANGELOG.md](CHANGELOG.md) and on the
+[Releases](https://github.com/Jimmy102836/tiktok-shop-hook-to-cta/releases) page.
+
 ## Key references
 
 - [Chinese employee handbook in Markdown](docs/tiktok-shop-hook-to-cta-员工使用说明书.md) for filming, editing, review and publishing
@@ -79,6 +88,7 @@ Product CTR, add-to-cart and conversion judge whether the Hook found qualified b
 - `references/nick-g-1572-video-analysis.md` covers Hook, Story, Proof, CTA, formats and winner replication
 - `references/nick-g-2176-hook-analysis.md` covers six Hook types, buyer filtering and filming rules
 - `references/benjamin-jordan-hook-analysis.md` covers visual interruption, emotional audio, text roles and buyer-fit checks
+- `references/cj-weber-1000-video-analysis.md` covers contrast demonstration, follow-ups, good versus bad viral and category patterns
 
 ## Boundaries
 

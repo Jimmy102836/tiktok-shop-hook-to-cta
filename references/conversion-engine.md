@@ -101,25 +101,24 @@ For every primary Hook, record a buyer-fit hypothesis in addition to the attenti
 Views are a reach diagnostic. A high-view Hook with weak qualified metrics may be a targeting failure
 even when its first-second retention looks strong.
 
-- Food and drinks. Taste, occasion, label, pack, and sensory action
-- Tools and cleaning. Visible mess, method, result, and time or effort saved
-- Beauty and personal care. Routine, texture, application, objection, and appearance language
-- Apparel. Fit, occasion, fabric, movement, and sizing friction
-- Electronics. Problem scene, feature demo, compatibility, setup, and price
-- Dental, wellness, and regulated products. Label, routine, approved evidence, and conservative claims
+Before approving a Hook, ask whether someone who loves this video would also want to buy the product. If
+not, rewrite it.
+
+Use the product-type patterns in step 4 of [SKILL.md](../SKILL.md) as the starting point for angles.
 
 ## 5. Scriptability score
 
 After drafting the primary version, score it from 0 to 100.
 
-- Hook specificity 20
-- Buyer relevance 20
-- Demonstration proof 20
+- Hook specificity 15
+- Buyer relevance 15
+- Body momentum 25. Each line makes the viewer need the next one
+- Demonstration proof 15
 - Objection answer 15
-- Offer clarity 15
-- CTA specificity 10
+- Offer clarity 5
+- CTA naturalness 10
 
-If the score is below 70, revise the weakest two areas before returning the script. Keep claim risk
+If the score is below 70, or body momentum is below 18, revise before returning the script. Keep claim risk
 and page friction as separate warnings. A high score reflects script quality and test readiness. It
 does not predict guaranteed sales.
 
@@ -129,8 +128,8 @@ Return one primary control script and two challengers.
 
 - Control. The highest-scoring angle with the complete body, offer, and CTA.
 - Challenger A. Keep the body and CTA. Change only the first three seconds to a problem or POV hook.
-- Challenger B. Keep the product facts and CTA. Change only the first body section to a demonstration,
-  objection, or value angle.
+- Challenger B. Keep the Hook, product facts, and offer. Replace the body with a different engine and let
+  its CTA continue its own scene.
 
 Give each version a hypothesis, target buyer, changed variable, and success metric. Do not change the
 hook, body, offer, and CTA at the same time because the result would be hard to diagnose.
@@ -147,9 +146,10 @@ Before the CTA, make the most relevant purchase questions easy to answer.
 - How it is used, sized, installed, or stored
 - What return or food-safety limitation is visible
 
-Use one CTA with one action and one current reason. Say “check the coupon” or “check today’s offer”
-when the page makes the offer variable. Use stock or liquidation language only when the page or seller
-confirms it.
+Use one CTA that continues the scene in the creator's normal voice and gives one current reason. Put price
+and shipping on screen. Follow step 8 of [SKILL.md](../SKILL.md) for CTA styles. Say “check” only
+for the parts the page makes variable, such as a coupon or the final total. Use stock or liquidation
+language only when the page or seller confirms it.
 
 ## 8. Post-publish diagnosis
 
@@ -159,9 +159,12 @@ When performance data is supplied, diagnose the earliest failing stage and chang
 | --- | --- | --- |
 | Low 1-second hold | First frame lacks a visible question or action | Replace the opening visual |
 | Low 3-second hold | Hook promise is vague or mismatched | Rewrite the spoken hook and text |
+| Drop right after the Hook pays off | The body has no open question left | Rebuild the body around one engine and hold the reveal longer |
 | Drop during setup | Buyer qualification or objection is too long | Shorten the setup and show the product sooner |
 | Good retention, low product clicks | Offer, proof, or product identification is unclear | Clarify variant, price, proof, or CTA |
 | High views, weak product clicks or conversion | Hook attracts the wrong viewers or creates curiosity without product fit | Rewrite the buyer signal or text context while keeping body and offer stable |
+| High views, comments are off-topic | The video entertains people who do not want the product | Do not follow up or replicate. Rewrite the buyer signal |
+| High views, comments ask where to buy, size, color, or restock | Warm buyers are waiting for answers | Start the follow-up plan in [SKILL.md](../SKILL.md) |
 | Good clicks, low add-to-cart | Page friction or product fit concern remains | Answer price, shipping, size, taste, setup, or compatibility |
 | Good add-to-cart, low purchase | Offer or checkout friction is blocking completion | Test offer framing and remove unsupported urgency |
 | Comments repeat one doubt | The objection map is incomplete | Add the exact doubt to the next body section |

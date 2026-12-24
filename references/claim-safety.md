@@ -26,6 +26,17 @@ avoid presenting it as a universal outcome.
 The statement promises treatment, cure, repair, guaranteed results, instant transformation, or
 absolute superiority without evidence. Remove it or flag it for approval.
 
+## Before-and-after footage and personal stories
+
+- Film both halves of a contrast for real, with the actual product and the same place, angle, and light.
+  Do not use filters, staged damage presented as real use, or stock footage as a result.
+- State the time between the two shots when the change is not instant.
+- Present one person's result as that person's experience, not as what every buyer will get.
+- A personal story must be the creator's own. Leave `[CREATOR FILL]` in the script instead of inventing
+  symptoms, family members, timelines, or results.
+- Check TikTok Shop's current content rules before using before-and-after footage for beauty, health,
+  or weight-related products. When in doubt, contrast the process instead of the body or a symptom.
+
 ## Dental and oral-care examples
 
 Safer language includes the product's listed ingredients, fluoride-free status, fresh-breath
@@ -51,7 +62,7 @@ provided appropriate evidence and approval for the target market.
 
 ## Urgency
 
-Use “check today's price,” “check whether the coupon is available,” or “see the current deal” when
-the offer is variable. Use “limited stock” or “selling out” only when the page or seller confirms
+Ask for the purchase directly, and keep “check” for what can change, such as “check whether the coupon
+is available” or “check the final total.” Use “limited stock” or “selling out” only when the page or seller confirms
 it.
 
