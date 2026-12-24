@@ -4,6 +4,18 @@
 
 Every release needs its own section here. The GitHub Release notes are taken from the matching section.
 
+## [0.9.1] - 2026-12-24
+
+**调整**
+
+- 重写员工使用说明书，对应 0.9.0 起的两部分脚本，Markdown、Word 和 PDF 内容一致
+- 说明书新增分镜表读法、结尾怎么念、哪些台词必须是真的、视频爆了之后怎么跟进，以及负责人审稿的检查问题
+- 最后一页是可以单独打印的速查卡
+
+**English summary**
+
+- Rewrote the Chinese employee handbook for the two-part scripts introduced in 0.9.0, in Markdown, Word, and PDF
+
 ## [0.9.0] - 2026-12-24
 
 包含未单独发布的 0.8.0。Includes the changes from 0.8.0, which was not released separately.

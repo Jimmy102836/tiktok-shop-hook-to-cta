@@ -8,7 +8,7 @@ description: >-
   Route health, beauty, food, and other claim-sensitive products through stricter evidence checks.
 license: MIT
 metadata:
-  version: "0.9.0"
+  version: "0.9.1"
   language: zh-CN
 ---
 

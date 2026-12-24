@@ -56,7 +56,7 @@ npx skills@latest add Jimmy102836/tiktok-shop-hook-to-cta
 
 ## 版本记录
 
-当前版本 `0.9.0`。body 围绕一个实验、争论或悬念推进，CTA 接着剧情说，拍摄人员只看第一部分的拍摄稿。新版样例见 [examples/ceelike-toothpaste.md](examples/ceelike-toothpaste.md)。
+当前版本 `0.9.1`。body 围绕一个实验、争论或悬念推进，CTA 接着剧情说，拍摄人员只看第一部分的拍摄稿。新版样例见 [examples/ceelike-toothpaste.md](examples/ceelike-toothpaste.md)。
 
 每个版本改了什么，见 [CHANGELOG.md](CHANGELOG.md) 和 [Releases](https://github.com/Jimmy102836/tiktok-shop-hook-to-cta/releases)。
 

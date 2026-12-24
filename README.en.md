@@ -66,7 +66,7 @@ Product CTR, add-to-cart and conversion judge whether the Hook found qualified b
 
 ## Version history
 
-The current version is `0.9.0`. Bodies run on one experiment, argument, or open question, CTAs continue the scene, and
+The current version is `0.9.1`. Bodies run on one experiment, argument, or open question, CTAs continue the scene, and
 filming staff only read the shooting sheet. See the new example in
 [examples/ceelike-toothpaste.md](examples/ceelike-toothpaste.md).
 
