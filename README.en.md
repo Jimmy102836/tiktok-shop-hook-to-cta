@@ -47,7 +47,8 @@ verify, record, film or test.
 
 ## Hook system
 
-Version `0.6.0` includes six Hook mechanisms from the reference-video analysis.
+Version `0.7.0` adds the three-layer Hook audit for visual pattern interruption, emotional audio,
+text roles, and qualified-buyer targeting.
 
 - Call-out
 - Reverse
@@ -57,8 +58,11 @@ Version `0.6.0` includes six Hook mechanisms from the reference-video analysis.
 - Perspective
 
 The skill treats a Hook as a buyer filter. The first three seconds use verbal, visual-text and visual-
-action layers. The layers must work with sound off and carry different information instead of
-repeating the same sentence.
+action layers. The visual layer breaks the feed pattern through movement, reaction, an unusual object,
+contrast or a satisfying action. The verbal or auditory layer transfers emotion and opens a question.
+The text layer adds context, a buyer benefit, or real social proof. The layers must work with sound
+off and carry different information instead of repeating the same sentence. Views indicate reach.
+Product CTR, add-to-cart and conversion judge whether the Hook found qualified buyers.
 
 ## Key references
 
@@ -74,6 +78,7 @@ repeating the same sentence.
 - `references/claim-safety.md` handles health, beauty, food and regulated claims
 - `references/nick-g-1572-video-analysis.md` covers Hook, Story, Proof, CTA, formats and winner replication
 - `references/nick-g-2176-hook-analysis.md` covers six Hook types, buyer filtering and filming rules
+- `references/benjamin-jordan-hook-analysis.md` covers visual interruption, emotional audio, text roles and buyer-fit checks
 
 ## Boundaries
 

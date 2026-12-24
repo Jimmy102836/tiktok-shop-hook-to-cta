@@ -37,7 +37,12 @@ close should explain why the viewer should act now and what to tap.
 
 ## Production rules extracted from the full video
 
-- Put a visible action, reaction, unusual prop, or contrast in the first frame.
+- Put a visible pattern interruption in the first frame. Use movement, a reaction, an unusual prop,
+  contrast, an unresolved state, or a satisfying action when the product supports it.
+- Treat the verbal or auditory opening as an emotion-transfer device as well as a line of copy. Record
+  the tone, reaction, sound, or music beat that makes the stance audible and leave one answer open.
+- Give the text Hook one job. It can add context, a buyer benefit, or real social proof. It should add
+  information rather than repeat the spoken line.
 - Use two attention mechanisms in the first few seconds when the product can support them.
 - State the objection or price assumption clearly, then answer it with a demonstration or supported
   explanation.
@@ -62,6 +67,9 @@ Record the following when another video is accessible.
 | --- | --- |
 | Opening action | The first visible movement, prop, expression, or scene |
 | Spoken hook | The first sentence and the tension it creates |
+| Auditory cue | Tone, reaction, sound, or music beat that transfers emotion |
+| Text role | Context, buyer benefit, or social proof |
+| Buyer-fit signal | The exact buyer the Hook is designed to attract |
 | Objection or situation | The buyer frustration, doubt, or price assumption |
 | Demonstration method | What the creator does and how the viewer can verify it |
 | Benefit translation | How a feature becomes a visible user outcome |

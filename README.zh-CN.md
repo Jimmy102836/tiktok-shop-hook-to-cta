@@ -43,7 +43,7 @@ npx skills@latest add Jimmy102836/tiktok-shop-hook-to-cta
 
 ## Hook 系统
 
-版本 `0.6.0` 加入了参考视频中的六种 Hook 机制。
+版本 `0.7.0` 加入了三层 Hook 的视觉打断、情绪声音、字幕角色和买家筛选检查。
 
 - Call-out，直接筛选目标买家
 - Reverse，反转买家熟悉的判断
@@ -52,7 +52,7 @@ npx skills@latest add Jimmy102836/tiktok-shop-hook-to-cta
 - Process，用步骤或检查顺序制造信息缺口
 - Perspective，提供一个新的判断角度
 
-这个 skill 把 Hook 当成买家筛选器。前三秒同时考虑口播、字幕和画面动作。静音播放时也要成立，三层信息要互相补充，避免重复同一句话。
+这个 skill 把 Hook 当成买家筛选器。前三秒同时考虑口播、字幕和画面动作。静音播放时也要成立，三层信息要互相补充，避免重复同一句话。视觉层优先使用移动、反应、不寻常物体、对比或可验证动作。口播和声音传递情绪并打开一个问题。字幕只承担上下文、买家利益或真实社会证明中的一个角色。播放量只代表触达，商品点击率、加购率和成交率用于判断是否吸引了正确买家。
 
 ## 关键参考文件
 
@@ -68,6 +68,7 @@ npx skills@latest add Jimmy102836/tiktok-shop-hook-to-cta
 - `references/claim-safety.md` 负责健康、美容、食品和敏感声称
 - `references/nick-g-1572-video-analysis.md` 记录 Hook、Story、Proof、CTA、内容形式和赢家复制
 - `references/nick-g-2176-hook-analysis.md` 记录六种 Hook、买家筛选逻辑和拍摄规则
+- `references/benjamin-jordan-hook-analysis.md` 记录三层 Hook、视觉打断、情绪声音、字幕角色和买家筛选检查
 
 ## 设计边界
 

@@ -43,6 +43,21 @@ For five hooks, vary at least four of these dimensions.
 Reject a hook slate when three or more hooks begin with the same pattern, such as “Before you buy,”
 “Check the label,” or “Tap to check.” Rewrite the slate with new mechanisms.
 
+## Three-layer opening audit
+
+When a reference-video framework calls for a stronger opening, record the three jobs separately.
+
+- **Visual pattern interruption**. Name the movement, reaction, unusual object, contrast, satisfying
+  action, or unresolved state that breaks the expected feed pattern.
+- **Verbal or auditory emotion**. Name the stance the creator transfers through delivery, a reaction,
+  sound, or music beat, and state the question that remains unanswered.
+- **Text role**. Mark the line as context, buyer benefit, or social proof. Keep it short, readable in
+  the safe area, and different from the spoken sentence.
+
+Every hook also needs a buyer-fit hypothesis. State who should recognize the opening, why that person
+may buy the product, and which product CTR, add-to-cart, or conversion signal will judge the test.
+Views are a reach diagnostic and cannot select the winner by themselves.
+
 ## Body architecture menu
 
 Vary the body as well as the first line.

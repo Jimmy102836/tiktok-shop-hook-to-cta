@@ -88,6 +88,19 @@ Useful angle types include problem to demo, objection answer, comparison, POV or
 value or price framing, routine or unboxing, and label or transparency. Route by product type when
 helpful.
 
+For every primary Hook, record a buyer-fit hypothesis in addition to the attention mechanism.
+
+| Field | What to record |
+| --- | --- |
+| Buyer signal | The exact person or situation the Hook names or shows |
+| Product fit | Why that person has a plausible reason to buy this listing |
+| Wrong-view risk | The unrelated viewers the Hook might attract through shock, controversy, or celebrity curiosity |
+| Proof path | The product action, label, review, or offer that can answer the opening |
+| Qualified metric | Product CTR, add-to-cart, or conversion used to judge the Hook |
+
+Views are a reach diagnostic. A high-view Hook with weak qualified metrics may be a targeting failure
+even when its first-second retention looks strong.
+
 - Food and drinks. Taste, occasion, label, pack, and sensory action
 - Tools and cleaning. Visible mess, method, result, and time or effort saved
 - Beauty and personal care. Routine, texture, application, objection, and appearance language
@@ -148,6 +161,7 @@ When performance data is supplied, diagnose the earliest failing stage and chang
 | Low 3-second hold | Hook promise is vague or mismatched | Rewrite the spoken hook and text |
 | Drop during setup | Buyer qualification or objection is too long | Shorten the setup and show the product sooner |
 | Good retention, low product clicks | Offer, proof, or product identification is unclear | Clarify variant, price, proof, or CTA |
+| High views, weak product clicks or conversion | Hook attracts the wrong viewers or creates curiosity without product fit | Rewrite the buyer signal or text context while keeping body and offer stable |
 | Good clicks, low add-to-cart | Page friction or product fit concern remains | Answer price, shipping, size, taste, setup, or compatibility |
 | Good add-to-cart, low purchase | Offer or checkout friction is blocking completion | Test offer framing and remove unsupported urgency |
 | Comments repeat one doubt | The objection map is incomplete | Add the exact doubt to the next body section |

@@ -107,26 +107,39 @@ proof], and the offer removes [friction].”
 > **Purpose / 用途**: Offer distinct first-frame openings that can stop the scroll and test different creative mechanisms.
 > **Use / 使用方法**: Choose one hook for the control and reserve the others for controlled tests. Film the opening visual exactly as described.
 
-| Version | Spoken hook | On-screen text | Opening visual | Mechanism | Test role |
-| --- | --- | --- | --- | --- | --- |
-| Control |  |  |  |  | primary |
-| Challenger A |  |  |  |  | hook variable |
-| Challenger B |  |  |  |  | first-body variable |
+| Version | Target buyer | Spoken hook | Auditory emotion or cue | On-screen text | Text role | Opening visual | Pattern-interrupt type | Mechanism | Wrong-view risk | Test role |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Control |  |  |  |  | context / benefit / social proof |  |  |  |  | primary |
+| Challenger A |  |  |  |  | context / benefit / social proof |  |  |  |  | hook variable |
+| Challenger B |  |  |  |  | context / benefit / social proof |  |  |  |  | first-body variable |
 
 Use five distinct mechanisms across the full hook slate. Vary the creator role, first-frame action,
-buyer question, sentence structure, and proof shown first. A slate with three similar “check the
-label” or “before you buy” openings needs a rewrite.
+buyer question, sentence structure, proof shown first, and emotional delivery. State the buyer signal
+and wrong-view risk for every Hook. A slate with three similar “check the label” or “before you buy”
+openings needs a rewrite. Views are reach data. Use product CTR, add-to-cart, and conversion to judge
+whether the Hook found qualified buyers.
 
 ## [DECISION] Hook stack
 
 > **Purpose / 用途**: Align the first visual, spoken line, and on-screen text so the opening has one clear curiosity loop.
 > **Use / 使用方法**: Fill this in when a reference video or performance review calls for a stronger first three seconds. Keep the layers coordinated and keep unsupported claims out.
 
-| Layer | Exact line or action | Time | Proof or open loop | Why it fits this buyer |
-| --- | --- | --- | --- | --- |
-| Visual hook |  | 0–1s |  |  |
-| Verbal hook |  | 0–3s |  |  |
-| Text hook |  | 0–3s |  |  |
+| Layer | Exact line or action | Time | Pattern interrupt or delivery cue | Text role / proof / open loop | Why it fits this buyer |
+| --- | --- | --- | --- | --- | --- |
+| Visual hook |  | 0–1s | movement / reaction / unusual object / contrast / satisfying action |  |  |
+| Verbal or auditory hook |  | 0–3s | emotion, reaction, sound, or music beat | buyer tension and open loop |  |
+| Text hook |  | 0–3s | safe-area readability | context / benefit / social proof |  |
+
+## [DECISION] Hook buyer-fit check
+
+> **Purpose / 用途**: Separate a scroll-stopping opening from an opening that attracts people likely to buy the product.
+> **Use / 使用方法**: Complete one row for each Hook before choosing the Control. If the wrong-view risk is high, rewrite the buyer signal or text context.
+
+| Hook | Exact buyer signal | Why this person may buy | Wrong-view risk | Proof path after the opening | Qualified metric |
+| --- | --- | --- | --- | --- | --- |
+| Control |  |  |  |  | product CTR / add-to-cart / conversion |
+| Challenger A |  |  |  |  | product CTR / add-to-cart / conversion |
+| Challenger B |  |  |  |  | product CTR / add-to-cart / conversion |
 
 ## [DECISION] Content format
 
@@ -246,11 +259,14 @@ and proof ladder.
 > **Purpose / 用途**: Turn the control and challengers into a measurable experiment.
 > **Use / 使用方法**: Record the named metric for each version and keep the version that wins on the agreed decision rule.
 
-| Version | Changed variable | Hypothesis | Primary metric | Keep if |
-| --- | --- | --- | --- | --- |
-| Control |  |  |  |  |
-| Challenger A | Hook |  | 1–3s hold |  |
-| Challenger B | First body angle |  | 6s retention or product CTR |  |
+| Version | Changed variable | Hypothesis | Reach metric | Qualified metric | Keep if |
+| --- | --- | --- | --- | --- | --- |
+| Control |  |  | 1–3s hold | product CTR / add-to-cart / conversion |  |
+| Challenger A | Hook visual or first frame |  | 1–3s hold | product CTR / add-to-cart / conversion |  |
+| Challenger B | Hook delivery or first body angle |  | 1–3s hold | product CTR / add-to-cart / conversion |  |
+
+Select the winner using the qualified metric after the video reaches a reasonable delivery level.
+Do not select a Hook on views alone when it attracts weak product clicks or checkout behavior.
 
 ## [TEST] Post-publish diagnosis
 

@@ -8,7 +8,7 @@ description: >-
   Route health, beauty, food, and other claim-sensitive products through stricter evidence checks.
 license: MIT
 metadata:
-  version: "0.6.0"
+  version: "0.7.0"
   language: zh-CN
 ---
 
@@ -133,6 +133,11 @@ Read [references/nick-g-2176-hook-analysis.md](references/nick-g-2176-hook-analy
 provides the 2,176-hook Nick G video or asks for stronger, more varied Hooks. Use its six Hook types,
 buyer-filter principle, sound-off check, and non-repetition rule.
 
+Read [references/benjamin-jordan-hook-analysis.md](references/benjamin-jordan-hook-analysis.md) when
+the user provides Benjamin Jordan's 1,000-hook video, asks to study visual, verbal, auditory, or text
+Hooks, or wants more qualified buyers instead of more raw views. Use its pattern-interruption menu,
+emotion-transfer guidance, text-context and social-proof roles, and buyer-fit gate.
+
 Choose from talking-head demo, skit, in-store finding, before-and-after, or comment reply. State why
 the selected format fits the buyer, proof, and filming conditions. Keep comparison and before-and-after
 claims inside the evidence boundary.
@@ -143,6 +148,13 @@ least five different mechanisms. Vary the first-frame action, emotional entry, s
 buyer question, creator role, camera distance, and proof shown first. Reject a hook slate when three
 or more variants begin with the same pattern, such as “Before you buy,” “Check the label,” or “Tap to
 check.” The five options should feel like five different creative worlds.
+
+When the Benjamin Jordan model is used, add a buyer-fit check to every Hook slate. For each option,
+state the exact buyer signal, why that person might buy the current product, the risk of attracting
+wrong viewers, the proof path after the opening, and the conversion metric that will judge the test.
+Treat visual stopping power and qualified-buyer relevance as separate decisions. A Hook that creates
+views through unrelated controversy, celebrity curiosity, or shock without a product proof path is
+not a winning Hook.
 
 Route by product type when useful.
 
@@ -168,7 +180,7 @@ Use this sequence for a 30-second draft.
 
 | Timing | Beat | Required work |
 | --- | --- | --- |
-| 0–1s | Visual interruption | An unusual action, visible problem, product detail, reaction, or contrast |
+| 0–1s | Visual interruption | A pattern-breaking movement, reaction, unusual object, contrast, camera break, or visible problem with one unresolved detail |
 | 1–3s | Promise and open loop | A specific question or reason for the target buyer to continue |
 | 3–6s | Buyer qualification and resistance | Who this is for and the doubt, situation, or price assumption |
 | 6–15s | Demonstration | A clear method with two to four visible product actions |
@@ -183,9 +195,17 @@ creator can say naturally.
 When a reference-video framework is requested, combine three opening signals in the first 0–3 seconds
 when the product can support them.
 
-- Visual hook. A visible action, contrast, reaction, or unresolved state
-- Verbal hook. A short spoken line that opens a question or tension
-- Text hook. A brief on-screen line in a safe area that reinforces the open loop
+- Visual hook. A visible action, contrast, reaction, unusual object, satisfying motion, or unresolved state
+- Verbal or auditory hook. A short spoken line that opens a question or tension and uses an intentional emotional delivery, reaction, sound, or music beat when useful
+- Text hook. A brief safe-area line with one role. It adds context, a buyer benefit, or real social proof instead of repeating the spoken line
+
+Use the Benjamin Jordan model when relevant. The visual layer should interrupt the feed pattern
+through movement, an unusual object or image, a satisfying action, an observable problem or desired
+state, or an unusual angle. The verbal or auditory layer should transfer a useful emotion, use a
+strong but supported word or sound, or open a question. The text layer should add context, a buyer
+benefit, or real social proof. Keep the three layers complementary rather than repeating the same
+sentence. Do not force a shocking visual when it would be misleading, unsafe, or unrelated to the
+buyer's decision.
 
 Put the three signals in the Hook slate and the first shot rows. Do not force a visual stunt that the
 product cannot support. Keep one clear question and one proof path.
@@ -291,7 +311,8 @@ whether a line is narration, on-screen text, an edit instruction, or a complianc
 17. Test plan and success metrics
 18. Optional reference-video pattern notes
 19. Hook stack and selected content format when a reference video is used
-20. Winner replication plan when performance data identifies a winning version
+20. Hook buyer-fit check with wrong-view risk and conversion metric
+21. Winner replication plan when performance data identifies a winning version
 
 Use [references/full-script-template.md](references/full-script-template.md) for the production table.
 Use [references/value-and-friction.md](references/value-and-friction.md) for feature interpretation,
@@ -303,6 +324,9 @@ Use [references/nick-g-1572-video-analysis.md](references/nick-g-1572-video-anal
 user refers to the 1,572-video study or wants the five-format and three-hook framework. Use
 [references/nick-g-2176-hook-analysis.md](references/nick-g-2176-hook-analysis.md) when the user refers
 to the 2,176-hook study or asks for a stronger Hook system.
+Use [references/benjamin-jordan-hook-analysis.md](references/benjamin-jordan-hook-analysis.md) when
+the user provides Benjamin Jordan's 1,000-hook video or asks specifically for visual, verbal,
+auditory, text, or buyer-targeting Hook lessons.
 
 ### 10. Score and revise before returning
 
@@ -341,6 +365,12 @@ villain-versus-hero, price anchor, process, and perspective mechanisms when the 
 them. Let the first frame and text carry different information from the spoken line. Keep all
 examples inside the product evidence and claim boundary.
 
+If the requested video is Benjamin Jordan's “I Studied 1,000 TikTok Shop Hooks, Here's How to ACTUALLY
+Go Viral (and convert),” also read [references/benjamin-jordan-hook-analysis.md](references/benjamin-jordan-hook-analysis.md).
+Use its three-layer Hook model, pattern-interruption examples, emotion and open-loop guidance, text
+roles, and buyer-fit conversion gate. Treat the video's revenue, view counts, research count, and
+specific examples as case evidence, never as proof for the new product.
+
 Do not copy the reference video's wording, identity, performance numbers, inventory language, or
 product claims. A reference video's sales or view count is case evidence about that video. It is not
 an outcome promise for the new product.
@@ -355,6 +385,8 @@ stage and change one variable in the next version.
 - Low 3-second hold usually calls for a sharper promise and on-screen text
 - Retention drop during setup usually calls for a shorter qualification or faster product reveal
 - Good retention with low clicks usually calls for clearer offer, proof, or product identification
+- High views with weak product clicks, add-to-cart, or conversion can indicate that the Hook attracted
+  the wrong viewers. Rewrite the buyer signal or text context while keeping the body and offer stable
 - Good clicks with low add-to-cart usually calls for friction removal around price, shipping, size,
   taste, setup, or compatibility
 - Good add-to-cart with low purchase usually calls for offer or checkout-friction testing
@@ -390,6 +422,9 @@ Before returning the package, verify the following.
 - The first three seconds contain a specific buyer question or visible action
 - When reference-video mode is used, the first three seconds align a visual, verbal, and text Hook or
   document why one layer is unavailable
+- When the Benjamin Jordan model is used, every Hook has a pattern-interruption action, an emotional
+  or open-loop cue, a text role, and a buyer-fit note
+- The Hook slate separates raw attention from qualified-buyer relevance and names a conversion metric
 - The body answers a real objection or situation before stacking features
 - Every major feature follows feature to mechanism to buyer outcome to footage proof
 - At least three buyer benefits are stated in plain language
